@@ -6,24 +6,16 @@ const TARGET_EMAIL = (process.env.TARGET_EMAIL || '').trim();
 const MAIL_WEBHOOK_URL = (process.env.MAIL_WEBHOOK_URL || '').trim();
 const DATA_FILE = './jobs.json';
 
+// Google 32 kelime sınırına takılmayan kısa, yüksek isabetli sorgular
 const QUERIES = [
-  {
-    cat: 'ekskavator',
-    q: 'Ankara ("ekskavatör" OR "paletli kepçe" OR "kepçe operatörü" OR "iş makinesi operatörü") iş ilanı'
-  },
-  {
-    cat: 'loder',
-    q: 'Ankara ("loder" OR "lastikli loder" OR "yükleyici operatörü" OR "beko loder") iş ilanı'
-  },
-  {
-    cat: 'tir',
-    q: 'Ankara ("CE ehliyet" OR "tır şoförü" OR "çekici şoförü" OR "lowbed" OR "ağır nakliye") SRC iş ilanı'
-  },
-  {
-    cat: 'kamyon',
-    q: 'Ankara ("kamyon şoförü" OR "hafriyat kamyonu" OR "damperli kamyon" OR "maden kamyonu" OR "kaya kamyonu" OR "mikser şoförü") SRC iş ilanı'
-  }
+  { cat: 'ekskavator', q: 'Ankara ekskavatör kepçe operatörü iş ilanı' },
+  { cat: 'loder', q: 'Ankara loder yükleyici operatörü iş ilanı' },
+  { cat: 'tir', q: 'Ankara tır şoförü çekici lowbed iş ilanı' },
+  { cat: 'kamyon', q: 'Ankara kamyon hafriyat maden şoförü iş ilanı' }
 ];
+
+const JOB_SITES =
+  '(site:isinolsun.com OR site:eleman.net OR site:kariyer.net OR site:tr.jooble.org OR site:sahibinden.com)';
 
 const ALLOWED_JOB_DOMAINS = [
   'isinolsun.com',
@@ -39,9 +31,6 @@ const ALLOWED_JOB_DOMAINS = [
   'isbul.net',
   'linkedin.com'
 ];
-
-const JOB_SITES =
-  '(site:isinolsun.com OR site:eleman.net OR site:kariyer.net OR site:sahibinden.com/is-ilanlari OR site:tr.jooble.org OR site:tr.indeed.com OR site:iskur.gov.tr OR site:yenibiris.com OR site:elemanonline.com.tr OR site:secretcv.com OR site:isbul.net)';
 
 const ANKARA_DISTRICTS = [
   'Çankaya', 'Ostim', 'İvedik', 'Sincan', 'Gölbaşı', 'Yenimahalle', 'Etimesgut',
@@ -95,39 +84,74 @@ function isRealJobUrl(rawUrl = '') {
 function isRelevantAnkaraJob(title = '', snippet = '', url = '') {
   if (!isRealJobUrl(url)) return false;
 
-  const t = `${title} ${snippet}`.toLocaleLowerCase('tr-TR'); if (BLOCKED_WORDS.some(w => t.includes(w))) return false;  const blockedMachines = ['forklift', 'vinç operatörü', 'kule vinç', 'forklift operatörü']; const hasOwnMachine = t.includes('ekskavatör') \vert{}\vert{} t.includes('loder') \vert{}\vert{} t.includes('kepçe') \vert{}\vert{} t.includes('tır') \vert{}\vert{} t.includes('kamyon') \vert{}\vert{} t.includes('çekici') \vert{}\vert{} t.includes('lowbed') \vert{}\vert{} t.includes('hafriyat') \vert{}\vert{} t.includes('maden') \vert{}\vert{} t.includes('iş makinesi') \vert{}\vert{} t.includes('ce ') \vert{}\vert{} t.includes('src');  if (blockedMachines.some(b => t.includes(b)) && !hasOwnMachine) return false; return true; }  function extractPhone(text = '') { const m = text.match(/(?:\+90\vert{}0)?\s*\(?(5\d{2}\vert{}312\vert{}850\vert{}444)\)?[\s.-]*(\d{3})[\s.-]*(\d{2})[\s.-]*(\d{2})/); if (!m) return null; if (m[1] === '444') return `444${m[2]}${m[3]}`; return `0${m[1]}${m[2]}${m[3]}${m[4]}`; }  function extractDistrict(text = '') { const lower = text.toLocaleLowerCase('tr-TR'); for (const d of ANKARA_DISTRICTS) { if (lower.includes(d.toLocaleLowerCase('tr-TR'))) return d; } return 'Ankara Genel'; }  function extractSalary(text = '') { const m = text.match(/(\d{2,3}[.\s]?\d{3}\s*(?:-\vert{}\s*ile\s*)?\s*(?:\d{2,3}[.\s]?\d{3})?\s*(?:TL\vert{}₺\vert{}lira))/i); return m ? m[1].trim() : null; }  function detectCategory(text, fallback) { const t = text.toLocaleLowerCase('tr-TR'); if (t.includes('ekskavatör') \vert{}\vert{} t.includes('paletli')) return 'ekskavator'; if (t.includes('loder') \vert{}\vert{} t.includes('yükleyici')) return 'loder'; if (t.includes('tır') \vert{}\vert{} t.includes('tir ') \vert{}\vert{} t.includes('lowbed') \vert{}\vert{} t.includes('çekici') \vert{}\vert{} t.includes('dorse') \vert{}\vert{} t.includes('ce sınıf') \vert{}\vert{} t.includes('ce ehliyet')) { return 'tir'; } if (t.includes('kamyon') \vert{}\vert{} t.includes('hafriyat') \vert{}\vert{} t.includes('maden') \vert{}\vert{} t.includes('damper') \vert{}\vert{} t.includes('mikser')) { return 'kamyon'; } return fallback; }  function decodeHtml(str = '') { return str .replace(/<[^>]+>/g, ' ') .replace(/&amp;/g, '&') .replace(/&quot;/g, '"') .replace(/&#39;/g, "'") .replace(/&lt;/g, '<') .replace(/&gt;/g, '>') .replace(/\s+/g, ' ') .trim(); }  async function searchSerper(query) { const res = await fetch('https://google.serper.dev/search', { method: 'POST', headers: { 'X-API-KEY': SERPER_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ q: `${query} ${JOB_SITES}`, gl: 'tr', hl: 'tr', tbs: 'qdr:w', num: 20 }) }); if (!res.ok) return []; const data = await res.json(); return (data.organic \vert{}\vert{} []).map(item => ({ title: item.title \vert{}\vert{} '', url: normalizeUrl(item.link \vert{}\vert{} ''), snippet: item.snippet \vert{}\vert{} '', source: new URL(item.link).hostname.replace(/^www\./, ''), date: item.date \vert{}\vert{} 'Yeni' })); }  async function searchJobBoardsFallback(query) { const url = `https://html.duckduckgo.com/html/?q=${encodeURIComponent(`${query} ${JOB_SITES}`)}`;
-  const res = await fetch(url, {
-    headers: {
-      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-      'Accept-Language': 'tr-TR,tr;q=0.9'
-    }
-  });
-  if (!res.ok) return [];
-  const html = await res.text();
-  const blocks = html.split('class="result__body"').slice(1);
-  const results = [];
+  const t = `${title} ${snippet}`.toLocaleLowerCase('tr-TR');
+  if (BLOCKED_WORDS.some(w => t.includes(w))) return false;
 
-  for (const block of blocks) {
-    const linkMatch = block.match(/class="result__a"[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
-    if (!linkMatch) continue;
-    let rawHref = linkMatch[1].replace(/&amp;/g, '&');
-    if (rawHref.startsWith('//')) rawHref = 'https:' + rawHref;
-    try {
-      const parsed = new URL(rawHref);
-      const uddg = parsed.searchParams.get('uddg');
-      if (uddg) rawHref = uddg;
-    } catch {}
+  const blockedMachines = ['forklift', 'vinç operatörü', 'kule vinç', 'forklift operatörü'];
+  const hasOwnMachine =
+    t.includes('ekskavatör') || t.includes('loder') || t.includes('kepçe') ||
+    t.includes('tır') || t.includes('kamyon') || t.includes('çekici') ||
+    t.includes('lowbed') || t.includes('hafriyat') || t.includes('maden') ||
+    t.includes('iş makinesi') || t.includes('ce ') || t.includes('src');
 
-    const cleanUrl = normalizeUrl(rawHref);
-    if (!isRealJobUrl(cleanUrl)) continue;
+  if (blockedMachines.some(b => t.includes(b)) && !hasOwnMachine) return false;
+  return true;
+}
 
-    const title = decodeHtml(linkMatch[2]);
-    const snipMatch = block.match(/class="result__snippet"[^>]*>([\s\S]*?)<\/a>|class="result__snippet"[^>]*>([\s\S]*?)<\/div>/i);
-    const snippet = decodeHtml((snipMatch?.[1] || snipMatch?.[2] || ''));
-    const source = new URL(cleanUrl).hostname.replace(/^www\./, '');
-    results.push({ title, url: cleanUrl, snippet, source, date: 'Yeni' });
+function extractPhone(text = '') {
+  const m = text.match(/(?:\+90|0)?\s*\(?(5\d{2}|312|850|444)\)?[\s.-]*(\d{3})[\s.-]*(\d{2})[\s.-]*(\d{2})/);
+  if (!m) return null;
+  if (m[1] === '444') return `444${m[2]}${m[3]}`;
+  return `0${m[1]}${m[2]}${m[3]}${m[4]}`;
+}
+
+function extractDistrict(text = '') {
+  const lower = text.toLocaleLowerCase('tr-TR');
+  for (const d of ANKARA_DISTRICTS) {
+    if (lower.includes(d.toLocaleLowerCase('tr-TR'))) return d;
   }
-  return results;
+  return 'Ankara Genel';
+}
+
+function extractSalary(text = '') {
+  const m = text.match(/(\d{2,3}[.\s]?\d{3}\s*(?:-|\s*ile\s*)?\s*(?:\d{2,3}[.\s]?\d{3})?\s*(?:TL|₺|lira))/i);
+  return m ? m[1].trim() : null;
+}
+
+function detectCategory(text, fallback) {
+  const t = text.toLocaleLowerCase('tr-TR');
+  if (t.includes('ekskavatör') || t.includes('paletli')) return 'ekskavator';
+  if (t.includes('loder') || t.includes('yükleyici')) return 'loder';
+  if (t.includes('tır') || t.includes('tir ') || t.includes('lowbed') || t.includes('çekici') || t.includes('dorse') || t.includes('ce sınıf') || t.includes('ce ehliyet')) {
+    return 'tir';
+  }
+  if (t.includes('kamyon') || t.includes('hafriyat') || t.includes('maden') || t.includes('damper') || t.includes('mikser')) {
+    return 'kamyon';
+  }
+  return fallback;
+}
+
+async function searchSerper(query) {
+  const fullQuery = `${query} ${JOB_SITES}`;
+  const res = await fetch('https://google.serper.dev/search', {
+    method: 'POST',
+    headers: { 'X-API-KEY': SERPER_KEY, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ q: fullQuery, gl: 'tr', hl: 'tr', tbs: 'qdr:m', num: 20 })
+  });
+  if (!res.ok) {
+    console.error(`Serper hata (${res.status}):`, await res.text());
+    return [];
+  }
+  const data = await res.json();
+  const organic = data.organic || [];
+  console.log(`[${query}] Serper ham sonuç: ${organic.length}`);
+  return organic.map(item => ({
+    title: item.title || '',
+    url: normalizeUrl(item.link || ''),
+    snippet: item.snippet || '',
+    source: new URL(item.link).hostname.replace(/^www\./, ''),
+    date: item.date || 'Yeni'
+  }));
 }
 
 async function tryPeekPhone(url) {
@@ -156,4 +180,95 @@ async function sendEmail(newJobs) {
   const htmlList = newJobs.map(j => `
     <div style="border:1px solid #ddd;border-radius:8px;padding:12px;margin-bottom:10px;font-family:sans-serif;">
       <div style="font-weight:bold;font-size:15px;">${j.title}</div>
-      <div style="color
+      <div style="color:#555;font-size:13px;margin:6px 0;">${j.snippet}</div>
+      <div style="font-size:12px;color:#777;">İlçe: ${j.district} | Kaynak: ${j.source} | Kategori: ${j.category.toUpperCase()}</div>
+      <div style="margin-top:8px;">
+        <a href="${j.url}" style="background:#111;color:#fff;padding:6px 12px;border-radius:6px;text-decoration:none;font-size:13px;">İlana Git</a>
+        ${j.phone ? `<a href="tel:${j.phone}" style="background:#16a34a;color:#fff;padding:6px 12px;border-radius:6px;text-decoration:none;font-size:13px;margin-left:6px;">Ara: ${j.phone}</a>` : ''}
+      </div>
+    </div>
+  `).join('');
+
+  const subject = `🚜 Ankara'da ${newJobs.length} Yeni İş İlanı Bulundu`;
+  const html = `<h3>Ankara Operatör & Ağır Vasıta Yeni İlanlar</h3>${htmlList}`;
+
+  if (MAIL_WEBHOOK_URL) {
+    await fetch(MAIL_WEBHOOK_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ to: TARGET_EMAIL, subject, html, jobs: newJobs })
+    }).catch(() => {});
+  } else if (RESEND_KEY) {
+    await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${RESEND_KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        from: 'Ankara İş Robotu <onboarding@resend.dev>',
+        to: [TARGET_EMAIL],
+        subject,
+        html
+      })
+    }).catch(() => {});
+  }
+}
+
+async function run() {
+  if (!SERPER_KEY) {
+    console.error('SERPER_API_KEY tanımlı değil!');
+    process.exit(1);
+  }
+
+  let existing = [];
+  try {
+    const raw = await fs.readFile(DATA_FILE, 'utf8');
+    existing = JSON.parse(raw).jobs || [];
+  } catch {}
+
+  existing = existing.filter(j => isRelevantAnkaraJob(j.title, j.snippet, j.url));
+
+  const seenUrls = new Set(existing.map(j => normalizeUrl(j.url)));
+  const fresh = [];
+
+  for (const item of QUERIES) {
+    const results = await searchSerper(item.q);
+    for (const r of results) {
+      if (!r.url || seenUrls.has(r.url)) continue;
+      if (!isRelevantAnkaraJob(r.title, r.snippet, r.url)) continue;
+      seenUrls.add(r.url);
+
+      const combined = `${r.title} ${r.snippet}`;
+      let phone = extractPhone(combined);
+      if (!phone && fresh.length < 10) {
+        phone = await tryPeekPhone(r.url);
+      }
+
+      fresh.push({
+        id: Buffer.from(r.url).toString('base64').replace(/[^a-zA-Z0-9]/g, '').slice(0, 16),
+        title: r.title,
+        url: r.url,
+        snippet: r.snippet,
+        source: r.source,
+        category: detectCategory(combined, item.cat),
+        district: extractDistrict(combined),
+        salary: extractSalary(combined),
+        phone,
+        foundAt: new Date().toISOString()
+      });
+    }
+  }
+
+  const merged = [...fresh, ...existing].slice(0, 150);
+  await fs.writeFile(
+    DATA_FILE,
+    JSON.stringify({ updatedAt: new Date().toISOString(), count: merged.length, jobs: merged }, null, 2)
+  );
+
+  if (fresh.length > 0) {
+    await sendEmail(fresh);
+    console.log(`${fresh.length} yeni iş ilanı eklendi (toplam ${merged.length}).`);
+  } else {
+    console.log(`Yeni ilan yok (mevcut temiz ilan: ${merged.length}).`);
+  }
+}
+
+run();
