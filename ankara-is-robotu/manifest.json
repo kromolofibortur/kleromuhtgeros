@@ -1,0 +1,23 @@
+{
+  "name": "Ankara Operatör & Ağır Vasıta İş Robotu",
+  "short_name": "Ankara İş",
+  "description": "Ankara paletli ekskavatör, lastikli loder, tır (CE) ve kamyon (C+SRC) otomatik iş tarayıcısı.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
