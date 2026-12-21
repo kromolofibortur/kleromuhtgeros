@@ -1,10 +1,13 @@
 import fs from 'fs/promises';
+import crypto from 'crypto';
 
 const SERPER_KEY = (process.env.SERPER_API_KEY || '').trim();
 const RESEND_KEY = (process.env.RESEND_API_KEY || '').trim();
 const TARGET_EMAIL = (process.env.TARGET_EMAIL || '').trim();
 const MAIL_WEBHOOK_URL = (process.env.MAIL_WEBHOOK_URL || '').trim();
 const DATA_FILE = './jobs.json';
+
+const makeId = (url) => crypto.createHash('sha1').update(url).digest('hex').slice(0, 16);
 
 const QUERIES = [
   { cat: 'ekskavator', q: 'Ankara ekskavatör operatörü iş ilanları' },
@@ -190,7 +193,10 @@ async function run() {
     existing = JSON.parse(raw).jobs || [];
   } catch {}
 
-  existing = existing.filter(j => isRelevantAnkaraJob(j.title, j.snippet, j.url));
+  existing = existing
+    .filter(j => isRelevantAnkaraJob(j.title, j.snippet, j.url))
+    .map(j => ({ ...j, id: makeId(normalizeUrl(j.url)) }));
+
   const seenUrls = new Set(existing.map(j => normalizeUrl(j.url)));
   const fresh = [];
 
@@ -206,7 +212,7 @@ async function run() {
         phone = await tryPeekPhone(r.url);
       }
       fresh.push({
-        id: Buffer.from(r.url).toString('base64').replace(/[^a-zA-Z0-9]/g, '').slice(0, 16),
+        id: makeId(r.url),
         title: r.title,
         url: r.url,
         snippet: r.snippet,
