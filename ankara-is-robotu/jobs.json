@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-21T21:07:52.916Z",
-  "count": 16,
+  "updatedAt": "2026-12-21T22:04:20.269Z",
+  "count": 18,
   "jobs": [
+    {
+      "id": "bb11843eaa72f0fb",
+      "title": "Loder operatörüyüm Ankara içi iş arıyorum",
+      "url": "https://www.facebook.com/groups/1648356688802880/posts/4019130228392169",
+      "snippet": "Cemal Erdin ▻ KEPÇE OPERATÖRLERİ İŞ İLANLARI. 12w · Public · Ankara TOKİ'de çalışacak ekskavatör operatörü aranıyor çalışmak isteyen arkadaşlar bu numar ...",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-21T22:04:20.269Z"
+    },
+    {
+      "id": "f93f259676122bc3",
+      "title": "Ekskavatör operatörü ve tır şoförüyüm hangisi lazımsa ...",
+      "url": "https://www.facebook.com/groups/1215878638523870/posts/29983921007959583",
+      "snippet": "Ekskavatör operatörü ve tır şoförüyüm hangisi lazımsa boştayım sağlam yer arıyorum 05526539972. ... (Operatörlü / Operatörsüz) OSTİM / Ankara 0544 727 80 33.",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ostim",
+      "salary": null,
+      "phone": "05526539972",
+      "foundAt": "2026-12-21T22:04:20.269Z"
+    },
     {
       "id": "6aeaa6385e815926",
       "title": "Tır Şoförü İş İlanları",
