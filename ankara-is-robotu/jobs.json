@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-21T18:51:22.610Z",
-  "count": 8,
+  "updatedAt": "2026-12-21T19:19:12.226Z",
+  "count": 11,
   "jobs": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "🚛 TIR ŞOFÖRÜ İŞ ARIYORUM",
+      "url": "https://www.facebook.com/groups/679407928838970/posts/29919336467752728",
+      "snippet": "TIR ŞOFÖRÜ İŞ ARIYORUM CE sınıfı ehliyetim ve gerekli evraklarım tamdır. Aksaray /Merkez 0530 899 90 64 Yurtiçi / uzun yol çalışabilirim Düzenli ...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Saray",
+      "salary": null,
+      "phone": "05308999064",
+      "foundAt": "2026-12-21T19:19:07.032Z"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Betonel Prefabrik Tır / Dorse Şoförü İş İlanı - 26.11.2026",
+      "url": "https://www.kariyer.net/is-ilani/betonel-prefabrik-tir-dorse-soforu-4599532",
+      "snippet": "Kariyer.net'teki Betonel Prefabrik firmasına ait Tır / Dorse Şoförü iş ilanını hemen inceleyin ve başvurun!",
+      "source": "kariyer.net",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-21T19:19:07.636Z"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Kamyon, Personel Servis Şoförü ve Forklift Operatörü** ** ...",
+      "url": "https://www.facebook.com/groups/2247597245620182/posts/3020556468324252",
+      "snippet": "İŞ İLANI: Kamyon, Personel Servis Şoförü ve Forklift Operatörü Konum: ASO 2. Organize Sanayi Bölgesi, Ankara Sektör: Alüminyum ASO 2. OSB'de alüminyum ...",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-21T19:19:12.226Z"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "Ankara TOKİ'de çalışacak ekskavatör operatörü aranıyor ...",
