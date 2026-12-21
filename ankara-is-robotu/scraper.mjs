@@ -6,12 +6,17 @@ const TARGET_EMAIL = (process.env.TARGET_EMAIL || '').trim();
 const MAIL_WEBHOOK_URL = (process.env.MAIL_WEBHOOK_URL || '').trim();
 const DATA_FILE = './jobs.json';
 
-// Google 32 kelime sınırına takılmayan kısa, yüksek isabetli sorgular
+// Kısa OR sorguları (Google 32 kelime sınırının altında, yüksek isabetli)
 const QUERIES = [
-  { cat: 'ekskavator', q: 'Ankara ekskavatör kepçe operatörü iş ilanı' },
-  { cat: 'loder', q: 'Ankara loder yükleyici operatörü iş ilanı' },
-  { cat: 'tir', q: 'Ankara tır şoförü çekici lowbed iş ilanı' },
-  { cat: 'kamyon', q: 'Ankara kamyon hafriyat maden şoförü iş ilanı' }
+  { cat: 'ekskavator', q: 'Ankara (ekskavatör OR kepçe) operatörü iş ilanı' },
+  { cat: 'loder', q: 'Ankara (loder OR yükleyici) operatörü iş ilanı' },
+  { cat: 'tir', q: 'Ankara ("tır şoförü" OR lowbed OR çekici) iş ilanı' },
+  { cat: 'kamyon', q: 'Ankara ("kamyon şoförü" OR hafriyat OR "maden kamyonu") iş ilanı' },
+  {
+    cat: 'ekskavator',
+    q: 'Ankara (ekskavatör OR loder OR "tır şoförü" OR "kamyon şoförü") aranıyor site:facebook.com',
+    customSite: true
+  }
 ];
 
 const JOB_SITES =
@@ -29,7 +34,8 @@ const ALLOWED_JOB_DOMAINS = [
   'elemanonline.com.tr',
   'secretcv.com',
   'isbul.net',
-  'linkedin.com'
+  'linkedin.com',
+  'facebook.com'
 ];
 
 const ANKARA_DISTRICTS = [
@@ -63,7 +69,7 @@ function normalizeUrl(rawUrl) {
 function isRealJobUrl(rawUrl = '') {
   try {
     const u = new URL(rawUrl);
-    const host = u.hostname.toLowerCase().replace(/^www\./, '');
+    const host = u.hostname.toLowerCase().replace(/^(www|m|mbasic|tr-tr)\./, '');
     const path = u.pathname.toLowerCase();
 
     if (!ALLOWED_JOB_DOMAINS.some(d => host === d || host.endsWith('.' + d))) {
@@ -73,6 +79,9 @@ function isRealJobUrl(rawUrl = '') {
       return false;
     }
     if (host.endsWith('sahibinden.com') && !path.includes('is-ilanlari') && !path.includes('is-ilani')) {
+      return false;
+    }
+    if (host.endsWith('facebook.com') && /^\/(login|help|policies|watch|reel|marketplace)\b/.test(path)) {
       return false;
     }
     return true;
@@ -131,8 +140,8 @@ function detectCategory(text, fallback) {
   return fallback;
 }
 
-async function searchSerper(query) {
-  const fullQuery = `${query} ${JOB_SITES}`;
+async function searchSerper(item) {
+  const fullQuery = item.customSite ? item.q : `${item.q} ${JOB_SITES}`;
   const res = await fetch('https://google.serper.dev/search', {
     method: 'POST',
     headers: { 'X-API-KEY': SERPER_KEY, 'Content-Type': 'application/json' },
@@ -144,13 +153,13 @@ async function searchSerper(query) {
   }
   const data = await res.json();
   const organic = data.organic || [];
-  console.log(`[${query}] Serper ham sonuç: ${organic.length}`);
-  return organic.map(item => ({
-    title: item.title || '',
-    url: normalizeUrl(item.link || ''),
-    snippet: item.snippet || '',
-    source: new URL(item.link).hostname.replace(/^www\./, ''),
-    date: item.date || 'Yeni'
+  console.log(`[${item.q}] Serper ham sonuç: ${organic.length}`);
+  return organic.map(r => ({
+    title: r.title || '',
+    url: normalizeUrl(r.link || ''),
+    snippet: r.snippet || '',
+    source: new URL(r.link).hostname.replace(/^(www|m|mbasic|tr-tr)\./, ''),
+    date: r.date || 'Yeni'
   }));
 }
 
@@ -230,7 +239,7 @@ async function run() {
   const fresh = [];
 
   for (const item of QUERIES) {
-    const results = await searchSerper(item.q);
+    const results = await searchSerper(item);
     for (const r of results) {
       if (!r.url || seenUrls.has(r.url)) continue;
       if (!isRelevantAnkaraJob(r.title, r.snippet, r.url)) continue;
@@ -238,7 +247,7 @@ async function run() {
 
       const combined = `${r.title} ${r.snippet}`;
       let phone = extractPhone(combined);
-      if (!phone && fresh.length < 10) {
+      if (!phone && fresh.length < 10 && !r.source.includes('facebook.com')) {
         phone = await tryPeekPhone(r.url);
       }
 
