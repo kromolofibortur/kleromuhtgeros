@@ -6,22 +6,16 @@ const TARGET_EMAIL = (process.env.TARGET_EMAIL || '').trim();
 const MAIL_WEBHOOK_URL = (process.env.MAIL_WEBHOOK_URL || '').trim();
 const DATA_FILE = './jobs.json';
 
-// Kısa OR sorguları (Google 32 kelime sınırının altında, yüksek isabetli)
+// Serper ücretsiz hesap uyumlu düz aramalar (site: / OR / tırnak yok)
 const QUERIES = [
-  { cat: 'ekskavator', q: 'Ankara (ekskavatör OR kepçe) operatörü iş ilanı' },
-  { cat: 'loder', q: 'Ankara (loder OR yükleyici) operatörü iş ilanı' },
-  { cat: 'tir', q: 'Ankara ("tır şoförü" OR lowbed OR çekici) iş ilanı' },
-  { cat: 'kamyon', q: 'Ankara ("kamyon şoförü" OR hafriyat OR "maden kamyonu") iş ilanı' },
-  {
-    cat: 'ekskavator',
-    q: 'Ankara (ekskavatör OR loder OR "tır şoförü" OR "kamyon şoförü") aranıyor site:facebook.com',
-    customSite: true
-  }
+  { cat: 'ekskavator', q: 'Ankara ekskavatör operatörü iş ilanları' },
+  { cat: 'loder', q: 'Ankara loder operatörü iş ilanları' },
+  { cat: 'tir', q: 'Ankara tır şoförü CE iş ilanları' },
+  { cat: 'kamyon', q: 'Ankara kamyon şoförü hafriyat iş ilanları' },
+  { cat: 'ekskavator', q: 'Ankara kepçe operatörü tır kamyon şoförü aranıyor facebook' }
 ];
 
-const JOB_SITES =
-  '(site:isinolsun.com OR site:eleman.net OR site:kariyer.net OR site:tr.jooble.org OR site:sahibinden.com)';
-
+// Sadece gerçek iş ilanı siteleri ve Facebook (haber siteleri otomatik elenir)
 const ALLOWED_JOB_DOMAINS = [
   'isinolsun.com',
   'eleman.net',
@@ -35,6 +29,8 @@ const ALLOWED_JOB_DOMAINS = [
   'secretcv.com',
   'isbul.net',
   'linkedin.com',
+  'elemanuzmani.com',
+  'eleman.com.tr',
   'facebook.com'
 ];
 
@@ -48,10 +44,11 @@ const ANKARA_DISTRICTS = [
 ];
 
 const BLOCKED_WORDS = [
-  'haber', 'son dakika', 'kaza', 'devrildi', 'çarptı', 'yaralandı', 'hayatını kaybetti',
-  'feci', 'gözaltı', 'tutuklandı', 'belediye başkanı', 'maaşları ne kadar', 'ne kadar maaş',
-  'nasıl olunur', 'ehliyeti nasıl alınır', 'nedir?', 'şartları neler', 'sınav soruları',
-  'kurs ücretleri', 'satılık', 'ikinci el', 'kiralık ekskavatör', 'kiralık kepçe', 'kiralık kamyon'
+  'son dakika', 'trafik kazası', 'iş kazası', 'devrildi', 'çarptı', 'yaralandı',
+  'hayatını kaybetti', 'feci', 'gözaltı', 'tutuklandı', 'belediye başkanı',
+  'maaşları ne kadar', 'ne kadar maaş', 'nasıl olunur', 'ehliyeti nasıl alınır',
+  'nedir?', 'şartları neler', 'sınav soruları', 'kurs ücretleri', 'satılık',
+  'ikinci el', 'kiralık ekskavatör', 'kiralık kepçe', 'kiralık kamyon'
 ];
 
 function normalizeUrl(rawUrl) {
@@ -108,7 +105,7 @@ function isRelevantAnkaraJob(title = '', snippet = '', url = '') {
 }
 
 function extractPhone(text = '') {
-  const m = text.match(/(?:\+90|0)?\s*\(?(5\d{2}|312|850|444)\)?[\s.-]*(\d{3})[\s.-]*(\d{2})[\s.-]*(\d{2})/);
+  const m = text.match(/(?:\+90|0)?\s*\(?(5\d{2}\vert{}312\vert{}850\vert{}444)\)?[\s.-]*(\d{3})[\s.-]*(\d{2})[\s.-]*(\d{2})/);
   if (!m) return null;
   if (m[1] === '444') return `444${m[2]}${m[3]}`;
   return `0${m[1]}${m[2]}${m[3]}${m[4]}`;
@@ -141,11 +138,10 @@ function detectCategory(text, fallback) {
 }
 
 async function searchSerper(item) {
-  const fullQuery = item.customSite ? item.q : `${item.q} ${JOB_SITES}`;
   const res = await fetch('https://google.serper.dev/search', {
     method: 'POST',
     headers: { 'X-API-KEY': SERPER_KEY, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ q: fullQuery, gl: 'tr', hl: 'tr', tbs: 'qdr:m', num: 20 })
+    body: JSON.stringify({ q: item.q, gl: 'tr', hl: 'tr', tbs: 'qdr:m', num: 20 })
   });
   if (!res.ok) {
     console.error(`Serper hata (${res.status}):`, await res.text());
@@ -237,47 +233,3 @@ async function run() {
 
   const seenUrls = new Set(existing.map(j => normalizeUrl(j.url)));
   const fresh = [];
-
-  for (const item of QUERIES) {
-    const results = await searchSerper(item);
-    for (const r of results) {
-      if (!r.url || seenUrls.has(r.url)) continue;
-      if (!isRelevantAnkaraJob(r.title, r.snippet, r.url)) continue;
-      seenUrls.add(r.url);
-
-      const combined = `${r.title} ${r.snippet}`;
-      let phone = extractPhone(combined);
-      if (!phone && fresh.length < 10 && !r.source.includes('facebook.com')) {
-        phone = await tryPeekPhone(r.url);
-      }
-
-      fresh.push({
-        id: Buffer.from(r.url).toString('base64').replace(/[^a-zA-Z0-9]/g, '').slice(0, 16),
-        title: r.title,
-        url: r.url,
-        snippet: r.snippet,
-        source: r.source,
-        category: detectCategory(combined, item.cat),
-        district: extractDistrict(combined),
-        salary: extractSalary(combined),
-        phone,
-        foundAt: new Date().toISOString()
-      });
-    }
-  }
-
-  const merged = [...fresh, ...existing].slice(0, 150);
-  await fs.writeFile(
-    DATA_FILE,
-    JSON.stringify({ updatedAt: new Date().toISOString(), count: merged.length, jobs: merged }, null, 2)
-  );
-
-  if (fresh.length > 0) {
-    await sendEmail(fresh);
-    console.log(`${fresh.length} yeni iş ilanı eklendi (toplam ${merged.length}).`);
-  } else {
-    console.log(`Yeni ilan yok (mevcut temiz ilan: ${merged.length}).`);
-  }
-}
-
-run();
