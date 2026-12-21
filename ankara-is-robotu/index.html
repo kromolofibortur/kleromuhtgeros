@@ -1,553 +1,355 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Ankara İş">
-  <meta name="theme-color" content="#0f172a">
-  <link rel="manifest" href="manifest.json">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="icon" type="image/png" href="assets/apple-touch-icon.png">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Ankara İş" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
   <title>Ankara İş Robotu • Operatör & Ağır Vasıta</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --surface-2: #273549;
-      --border: #334155;
-      --text: #f8fafc;
+      --bg: #0b1120;
+      --card: #111827;
+      --card-border: #1e293b;
       --muted: #94a3b8;
+      --text: #f8fafc;
       --amber: #f59e0b;
-      --amber-dark: #78350f;
       --green: #16a34a;
-      --wa: #25d366;
       --blue: #2563eb;
-      --red: #ef4444;
+      --danger: #ef4444;
     }
-    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
-      padding: env(safe-area-inset-top) 0 calc(28px + env(safe-area-inset-bottom));
+      padding: 16px 14px 48px;
+      -webkit-tap-highlight-color: transparent;
     }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px; }
+    .wrap { max-width: 820px; margin: 0 auto; }
 
-    /* Sticky Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(15, 23, 42, 0.94);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(51, 65, 85, 0.7);
-      padding: 12px 14px 10px;
-    }
-    .header-inner { max-width: 720px; margin: 0 auto; }
-    .top-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .brand { display: flex; align-items: center; gap: 10px; }
-    .brand img { width: 34px; height: 34px; border-radius: 9px; border: 1px solid var(--border); }
-    .brand h1 { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -0.2px; }
-    .brand .sub { font-size: 11px; color: var(--amber); font-weight: 600; margin-top: 1px; }
-    .top-btns { display: flex; gap: 6px; }
-    .icon-btn {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 7px 11px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .icon-btn:active { transform: scale(0.96); }
-
-    .status-bar {
+    /* Header */
+    .header {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      font-size: 11.5px;
-      color: var(--muted);
-      margin-top: 8px;
-      gap: 8px;
+      justify-content: space-between;
+      gap: 12px;
       flex-wrap: wrap;
     }
-    .live-dot {
-      display: inline-block;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--green);
-      margin-right: 5px;
-      box-shadow: 0 0 8px var(--green);
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img {
+      width: 44px; height: 44px; border-radius: 12px;
+      border: 1px solid rgba(245,158,11,.5);
     }
+    .brand h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -.01em; }
+    .brand .sub { font-size: 12px; color: var(--amber); font-weight: 600; margin-top: 2px; }
+    .header-actions { display: flex; gap: 8px; }
+    .btn-top {
+      background: #1e293b; color: var(--text); border: 1px solid #334155;
+      border-radius: 10px; padding: 9px 13px; font-size: 13px; font-weight: 600;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-top:active { transform: scale(.97); }
+
+    /* Status bar */
+    .status {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 10px; font-size: 12px; color: var(--muted);
+      margin: 12px 2px 10px; flex-wrap: wrap;
+    }
+    .dot {
+      display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+      background: #22c55e; margin-right: 6px;
+    }
+    .dot.err { background: var(--danger); }
 
     /* Search */
     .search-box {
-      margin-top: 9px;
-      position: relative;
+      width: 100%; background: #162033; border: 1px solid #334155;
+      color: var(--text); border-radius: 12px; padding: 12px 14px;
+      font-size: 15px; outline: none; margin-bottom: 12px;
     }
-    .search-box input {
-      width: 100%;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text);
-      border-radius: 11px;
-      padding: 10px 12px 10px 36px;
-      font-size: 15px; /* 15px+ prevents iOS Safari zoom */
-      outline: none;
-    }
-    .search-box input:focus { border-color: var(--amber); }
-    .search-box span {
-      position: absolute;
-      left: 12px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-size: 14px;
-      opacity: 0.7;
-    }
+    .search-box:focus { border-color: var(--amber); }
 
-    /* Filter Chips */
+    /* Filter chips - mobilde kaydırmalı, bilgisayarda tam görünüm */
     .filters {
       display: flex;
-      gap: 7px;
-      overflow-x: auto;
-      padding: 10px 0 2px;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
-    }
-    .filters::-webkit-scrollbar { display: none; }
-    .chip {
-      background: var(--surface);
-      color: #e2e8f0;
-      border: 1px solid var(--border);
-      padding: 7px 12px;
-      border-radius: 20px;
-      font-size: 13px;
-      font-weight: 600;
-      white-space: nowrap;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-    .chip.active {
-      background: var(--amber);
-      color: #0f172a;
-      border-color: var(--amber);
-      font-weight: 700;
-    }
-
-    /* Cards */
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 15px;
-      margin-top: 12px;
-      transition: opacity 0.2s;
-    }
-    .card.done { opacity: 0.56; border-style: dashed; }
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      flex-wrap: nowrap;
       gap: 8px;
-      margin-bottom: 8px;
-      flex-wrap: wrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 2px 4px 10px 0;
+      margin-bottom: 10px;
+      scrollbar-width: thin;
+      scrollbar-color: #475569 transparent;
     }
-    .badges { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-    .badge {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 7px;
-      background: rgba(245, 158, 11, 0.16);
-      color: var(--amber);
+    .filters::-webkit-scrollbar { height: 6px; display: block; }
+    .filters::-webkit-scrollbar-thumb { background: #475569; border-radius: 999px; }
+    @media (min-width: 640px) {
+      .filters { flex-wrap: wrap; overflow-x: visible; }
     }
-    .badge-loc {
-      background: rgba(59, 130, 246, 0.16);
-      color: #93c5fd;
-    }
-    .badge-new {
-      background: rgba(22, 163, 74, 0.22);
-      color: #86efac;
-    }
-    .badge-salary {
-      background: rgba(16, 185, 129, 0.18);
-      color: #6ee7b7;
-    }
-    .time-tag { font-size: 11px; color: var(--muted); }
-
-    .title {
-      font-size: 16px;
-      font-weight: 700;
-      line-height: 1.35;
-      margin: 0 0 6px;
-      color: #ffffff;
-    }
-    .snippet {
-      font-size: 13.5px;
-      color: #cbd5e1;
-      line-height: 1.48;
-      margin: 0 0 10px;
-    }
-    .source {
-      font-size: 12px;
-      color: var(--muted);
-      margin-bottom: 12px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
-    .btn {
-      flex: 1;
-      min-width: 112px;
-      text-align: center;
-      text-decoration: none;
-      padding: 11px 12px;
-      border-radius: 11px;
-      font-size: 14px;
-      font-weight: 700;
-      border: none;
-      cursor: pointer;
-      color: #ffffff;
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      gap: 5px;
-    }
-    .btn:active { transform: scale(0.97); }
-    .btn-call { background: var(--green); }
-    .btn-wa { background: var(--wa); color: #052e16; }
-    .btn-link { background: var(--blue); }
-    .btn-mini {
+    .chip {
       flex: 0 0 auto;
-      min-width: 44px;
-      padding: 10px 12px;
-      background: var(--surface-2);
-      color: #e2e8f0;
-      border: 1px solid var(--border);
-      font-size: 13px;
+      background: #1e293b; color: #e2e8f0; border: 1px solid #334155;
+      border-radius: 999px; padding: 8px 14px; font-size: 13px; font-weight: 700;
+      cursor: pointer; white-space: nowrap;
     }
-    .btn-mini.saved { color: var(--amber); border-color: var(--amber); }
+    .chip.active { background: var(--amber); color: #0f172a; border-color: var(--amber); }
 
-    /* Quick Portals Bar */
-    .portals {
-      margin-top: 22px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 14px;
+    /* Hidden notice */
+    .hidden-bar {
+      display: none; justify-content: space-between; align-items: center;
+      background: #1e293b; border: 1px solid #334155; border-radius: 10px;
+      padding: 8px 12px; font-size: 12px; color: #cbd5e1; margin-bottom: 12px;
     }
-    .portals h3 { margin: 0 0 10px; font-size: 14px; color: var(--amber); }
-    .portal-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-    .portal-link {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      text-decoration: none;
-      padding: 10px 12px;
-      border-radius: 10px;
-      font-size: 13px;
-      font-weight: 600;
-      text-align: center;
+    .hidden-bar button {
+      background: var(--amber); color: #0f172a; border: none; border-radius: 8px;
+      padding: 5px 10px; font-weight: 700; font-size: 12px; cursor: pointer;
     }
 
-    /* Empty State */
+    /* Job list */
+    .jobs { display: flex; flex-direction: column; gap: 12px; }
+    .card {
+      background: var(--card); border: 1px solid var(--card-border);
+      border-radius: 16px; padding: 15px;
+    }
+    .card.called { border-color: rgba(22,163,74,.55); }
+    .meta {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 8px; flex-wrap: wrap; margin-bottom: 8px;
+    }
+    .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+    .badge {
+      font-size: 11px; font-weight: 700; padding: 4px 8px; border-radius: 8px;
+      background: #1e293b; color: #e2e8f0;
+    }
+    .badge.cat { background: rgba(245,158,11,.18); color: #fbbf24; }
+    .badge.dist { background: rgba(37,99,235,.22); color: #93c5fd; }
+    .badge.new { background: rgba(22,163,74,.25); color: #86efac; }
+    .badge.sal { background: rgba(168,85,247,.22); color: #d8b4fe; }
+    .date { font-size: 11px; color: var(--muted); }
+    .title { font-size: 16px; font-weight: 800; line-height: 1.35; margin: 4px 0 6px; }
+    .snippet { font-size: 13.5px; color: #cbd5e1; line-height: 1.45; margin: 0 0 8px; }
+    .source { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+    .source b { color: #e2e8f0; }
+
+    .actions {
+      display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+    }
+    .btn {
+      flex: 1 1 130px; display: inline-flex; justify-content: center; align-items: center;
+      gap: 6px; padding: 11px 12px; border-radius: 11px; font-size: 14px; font-weight: 700;
+      text-decoration: none; border: none; cursor: pointer; color: #fff;
+    }
+    .btn-call { background: var(--green); }
+    .btn-wa { background: #15803d; }
+    .btn-link { background: var(--blue); }
+    .icon-btn {
+      width: 42px; height: 42px; border-radius: 11px; border: 1px solid #334155;
+      background: #1e293b; color: #cbd5e1; font-size: 16px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto;
+    }
+    .icon-btn.active-star { background: rgba(245,158,11,.2); border-color: var(--amber); color: var(--amber); }
+    .icon-btn.active-call { background: rgba(22,163,74,.25); border-color: var(--green); color: #86efac; }
+
     .empty {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 18px;
-      text-align: center;
-      margin-top: 14px;
-      color: var(--muted);
-      line-height: 1.5;
+      background: var(--card); border: 1px solid var(--card-border);
+      border-radius: 16px; padding: 28px 16px; text-align: center; color: #cbd5e1;
+      font-size: 14px; line-height: 1.5;
+    }
+
+    /* Shortcuts */
+    .shortcuts {
+      margin-top: 18px; background: var(--card); border: 1px solid var(--card-border);
+      border-radius: 16px; padding: 14px;
+    }
+    .shortcuts h3 { margin: 0 0 10px; font-size: 14px; color: var(--amber); }
+    .sc-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px;
+    }
+    .sc-link {
+      display: block; text-align: center; text-decoration: none; color: #f8fafc;
+      background: #1e293b; border: 1px solid #334155; border-radius: 10px;
+      padding: 10px 12px; font-size: 13px; font-weight: 700;
     }
 
     /* Modal */
     .modal-bg {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 6, 23, 0.78);
-      z-index: 50;
-      align-items: flex-end;
-      justify-content: center;
-      padding: 14px;
+      display: none; position: fixed; inset: 0; background: rgba(0,0,0,.7);
+      align-items: center; justify-content: center; padding: 16px; z-index: 50;
     }
     .modal-bg.open { display: flex; }
     .modal {
-      width: 100%;
-      max-width: 560px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 18px;
-      margin-bottom: env(safe-area-inset-bottom);
+      width: 100%; max-width: 520px; background: #0f172a;
+      border: 1px solid #334155; border-radius: 16px; padding: 16px;
     }
-    .modal h2 { margin: 0 0 8px; font-size: 17px; }
-    .modal p { margin: 0 0 10px; font-size: 13px; color: var(--muted); line-height: 1.45; }
+    .modal h2 { margin: 0 0 6px; font-size: 16px; }
+    .modal p { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
     .modal textarea {
-      width: 100%;
-      min-height: 100px;
-      background: var(--bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 10px;
-      font-size: 14px;
-      line-height: 1.45;
-      font-family: inherit;
+      width: 100%; min-height: 120px; background: #1e293b; color: #f8fafc;
+      border: 1px solid #334155; border-radius: 10px; padding: 10px; font-size: 14px;
     }
-    .modal-actions { display: flex; gap: 8px; margin-top: 12px; }
-    .toast {
-      position: fixed;
-      bottom: calc(20px + env(safe-area-inset-bottom));
-      left: 50%;
-      transform: translateX(-50%);
-      background: #0f172a;
-      color: #ffffff;
-      border: 1px solid var(--amber);
-      padding: 10px 16px;
-      border-radius: 12px;
-      font-size: 13px;
-      font-weight: 600;
-      display: none;
-      z-index: 60;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    }
-  div:has(> button:nth-of-type(5)) {
-  display: flex !important;
-  flex-wrap: nowrap !important;
-  overflow-x: auto !important;
-  -webkit-overflow-scrolling: touch !important;
-  scrollbar-width: thin !important;
-  scrollbar-color: #475569 transparent !important;
-  padding-bottom: 8px !important;
-  padding-right: 16px !important;
-}
-div:has(> button:nth-of-type(5))::-webkit-scrollbar {
-  display: block !important;
-  height: 6px !important;
-}
-div:has(> button:nth-of-type(5))::-webkit-scrollbar-thumb {
-  background: #475569;
-  border-radius: 999px;
-}
-@media (min-width: 640px) {
-  div:has(> button:nth-of-type(5)) {
-    flex-wrap: wrap !important;
-    overflow-x: visible !important;
-  }
-}
+    .modal-btns { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
   </style>
 </head>
 <body>
-  <header>
-    <div class="header-inner">
-      <div class="top-row">
-        <div class="brand">
-          <img src="assets/apple-touch-icon.png" alt="Logo">
-          <div>
-            <h1>Ankara İş Robotu</h1>
-            <div class="sub">CE • C • G (Ekskavatör & Loder) • SRC</div>
-          </div>
-        </div>
-        <div class="top-btns">
-          <button class="icon-btn" onclick="openProfileModal()">🪪 Özet</button>
-          <button class="icon-btn" onclick="loadJobs(true)">↻ Yenile</button>
+  <div class="wrap">
+    <header class="header">
+      <div class="brand">
+        <img src="assets/apple-touch-icon.png" alt="Logo" />
+        <div>
+          <h1>Ankara İş Robotu</h1>
+          <div class="sub">CE • C • G (Ekskavatör &amp; Loder) • SRC</div>
         </div>
       </div>
-
-      <div class="status-bar">
-        <span id="statusText"><span class="live-dot"></span>Bağlanıyor...</span>
-        <span id="countdownText">Oto yenileme: 05:00</span>
+      <div class="header-actions">
+        <button class="btn-top" id="btnOpenMsg">🪪 Özet</button>
+        <button class="btn-top" id="btnRefresh">↻ Yenile</button>
       </div>
+    </header>
 
-      <div class="search-box">
-        <span>🔍</span>
-        <input id="searchInput" type="search" placeholder="İlçe veya iş ara (Ostim, Sincan, lowbed, damper...)" oninput="render()">
-      </div>
-
-      <div class="filters" id="filters">
-        <button class="chip active" data-f="all">Tümü</button>
-        <button class="chip" data-f="ekskavator">Ekskavatör</button>
-        <button class="chip" data-f="loder">Loder</button>
-        <button class="chip" data-f="tir">Tır / CE</button>
-        <button class="chip" data-f="kamyon">Kamyon / SRC</button>
-        <button class="chip" data-f="phone">📞 Telefonlu</button>
-        <button class="chip" data-f="saved">⭐ Kayıtlı</button>
-        <button class="chip" data-f="done">✅ Aradıklarım</button>
-      </div>
+    <div class="status">
+      <div><span class="dot" id="statusDot"></span><span id="statusText">Yükleniyor...</span></div>
+      <div id="countdown">Oto yenileme: 05:00</div>
     </div>
-  </header>
 
-  <main class="wrap">
-    <div id="list"></div>
+    <input type="search" id="searchInput" class="search-box" placeholder="İlçe veya iş ara (Ostim, Sincan, lowbed, damper...)" />
 
-    <section class="portals">
+    <div class="filters" id="filterBar">
+      <button class="chip active" data-filter="all">Tümü</button>
+      <button class="chip" data-filter="ekskavator">Ekskavatör</button>
+      <button class="chip" data-filter="loder">Loder</button>
+      <button class="chip" data-filter="tir">Tır / CE</button>
+      <button class="chip" data-filter="kamyon">Kamyon / SRC</button>
+      <button class="chip" data-filter="phone">📞 Telefonlu</button>
+      <button class="chip" data-filter="saved">⭐ Kayıtlı</button>
+      <button class="chip" data-filter="called">✅ Aradıklarım</button>
+    </div>
+
+    <div class="hidden-bar" id="hiddenBar">
+      <span id="hiddenInfo">Gizlenen ilan var</span>
+      <button id="btnUnhideAll">Tümünü Geri Getir</button>
+    </div>
+
+    <div class="jobs" id="jobsList"></div>
+
+    <section class="shortcuts">
       <h3>⚡ Ankara Direkt Arama Kısayolları</h3>
-      <div class="portal-grid">
-        <a class="portal-link" target="_blank" href="https://isinolsun.com/is-ilanlari/ankara-is-makinesi-operatoru">İşin Olsun • Operatör</a>
-        <a class="portal-link" target="_blank" href="https://isinolsun.com/is-ilanlari/ankara-tir-soforu">İşin Olsun • Tır / Kamyon</a>
-        <a class="portal-link" target="_blank" href="https://www.eleman.net/is-ilanlari/ankara-ekskavator-operatoru">Eleman.net • Ekskavatör</a>
-        <a class="portal-link" target="_blank" href="https://www.eleman.net/is-ilanlari/ankara-kamyon-soforu">Eleman.net • Kamyon</a>
-        <a class="portal-link" target="_blank" href="https://www.kariyer.net/is-ilanlari/ankara+is+makinesi+operatoru">Kariyer.net • Ankara</a>
-        <a class="portal-link" target="_blank" href="https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx">İŞKUR • Açık İşler</a>
+      <div class="sc-grid">
+        <a class="sc-link" target="_blank" rel="noopener" href="https://isinolsun.com/is-ilanlari/ankara-is-makinesi-operatoru">İşin Olsun • Operatör</a>
+        <a class="sc-link" target="_blank" rel="noopener" href="https://isinolsun.com/is-ilanlari/ankara-tir-soforu">İşin Olsun • Tır / Kamyon</a>
+        <a class="sc-link" target="_blank" rel="noopener" href="https://www.eleman.net/is-ilanlari/ankara/ekskavator-operatoru">Eleman.net • Ekskavatör</a>
+        <a class="sc-link" target="_blank" rel="noopener" href="https://www.eleman.net/is-ilanlari/ankara/kamyon-soforu">Eleman.net • Kamyon</a>
+        <a class="sc-link" target="_blank" rel="noopener" href="https://www.kariyer.net/is-ilanlari/ankara">Kariyer.net • Ankara</a>
+        <a class="sc-link" target="_blank" rel="noopener" href="https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx">İŞKUR • Açık İşler</a>
       </div>
     </section>
-  </main>
+  </div>
 
-  <!-- Hazır Başvuru Mesajı & Belge Özeti Modalı -->
-  <div class="modal-bg" id="profileModal" onclick="if(event.target===this) closeProfileModal()">
+  <div class="modal-bg" id="msgModal">
     <div class="modal">
-      <h2>🪪 Hazır Başvuru & WhatsApp Mesajım</h2>
-      <p>WhatsApp butonuna bastığında otomatik dolacak metni buradan düzenleyebilir veya tek tıkla kopyalayıp ilan sitelerine yapıştırabilirsin.</p>
-      <textarea id="waTemplateInput"></textarea>
-      <div class="modal-actions">
-        <button class="btn btn-call" onclick="copyTemplate()">📋 Kopyala</button>
-        <button class="btn btn-link" onclick="saveTemplate()">💾 Kaydet</button>
-        <button class="btn btn-mini" onclick="closeProfileModal()">Kapat</button>
+      <h2>🪪 Hazır Başvuru &amp; WhatsApp Mesajım</h2>
+      <p>WhatsApp butonuna bastığında otomatik dolacak metni buradan düzenleyebilirsin.</p>
+      <textarea id="msgText"></textarea>
+      <div class="modal-btns">
+        <button class="btn-top" id="btnCopyMsg">📋 Kopyala</button>
+        <button class="btn-top" id="btnSaveMsg">💾 Kaydet</button>
+        <button class="btn-top" id="btnCloseMsg">Kapat</button>
       </div>
     </div>
   </div>
 
-  <div class="toast" id="toast"></div>
-
   <script>
-    const DEFAULT_WA_MSG =
-      'Merhaba, Ankara "{ILAN}" ilanınız için ulaşıyorum. CE ve C sınıfı ehliyetim, SRC belgem, Paletli Ekskavatör (105.04) ve Lastik Tekerlekli Loder (105.06) operatörlük belgelerim mevcuttur. İlan güncel midir?';
-
-    const LABELS = {
+    const CAT_LABELS = {
       ekskavator: 'Paletli Ekskavatör',
       loder: 'Lastikli Loder',
-      tir: 'Tır / CE / SRC',
+      tir: 'Tır / CE',
       kamyon: 'Kamyon / SRC'
     };
+    const DEFAULT_MSG =
+      'Merhaba, Ankara iş ilanınız için ulaşıyorum. CE ve C sınıfı ehliyetim, SRC belgem, Paletli Ekskavatör (105.04) ve Lastik Tekerlekli Loder (105.06) operatörlük belgelerim mevcut. Müsait olduğunuzda görüşmek isterim.';
+
+    // Yeni sürümde durumlar doğrudan URL bazlı saklanır (ID çakışması yaşanmaz)
+    const STORE_SAVED = 'ankara_saved_urls_v2';
+    const STORE_CALLED = 'ankara_called_urls_v2';
+    const STORE_HIDDEN = 'ankara_hidden_urls_v2';
+    const STORE_MSG = 'ankara_wa_msg_v1';
 
     let allJobs = [];
     let currentFilter = 'all';
-    let secondsLeft = 300; // 5 dakika
+    let remainingSec = 300;
 
-    const doneIds = new Set(JSON.parse(localStorage.getItem('ankara_done') || '[]'));
-    const savedIds = new Set(JSON.parse(localStorage.getItem('ankara_saved') || '[]'));
-    const hiddenIds = new Set(JSON.parse(localStorage.getItem('ankara_hidden') || '[]'));
+    const readSet = (k) => {
+      try { return new Set(JSON.parse(localStorage.getItem(k) || '[]')); }
+      catch { return new Set(); }
+    };
+    const writeSet = (k, s) => localStorage.setItem(k, JSON.stringify([...s]));
 
-    function getTemplate() {
-      return localStorage.getItem('ankara_wa_tpl') || DEFAULT_WA_MSG;
-    }
+    let savedSet = readSet(STORE_SAVED);
+    let calledSet = readSet(STORE_CALLED);
+    let hiddenSet = readSet(STORE_HIDDEN);
 
-    function showToast(msg) {
-      const el = document.getElementById('toast');
-      el.textContent = msg;
-      el.style.display = 'block';
-      clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => { el.style.display = 'none'; }, 2400);
-    }
+    const jobKey = (j) => (j.url || j.id || '').trim();
 
-    function openProfileModal() {
-      document.getElementById('waTemplateInput').value = getTemplate();
-      document.getElementById('profileModal').classList.add('open');
-    }
-
-    function closeProfileModal() {
-      document.getElementById('profileModal').classList.remove('open');
-    }
-
-    function saveTemplate() {
-      const val = document.getElementById('waTemplateInput').value.trim();
-      if (val) localStorage.setItem('ankara_wa_tpl', val);
-      closeProfileModal();
-      showToast('Hazır mesaj kaydedildi.');
-      render();
-    }
-
-    async function copyTemplate() {
-      const val = document.getElementById('waTemplateInput').value.replace('"{ILAN}" ', '').trim();
-      try {
-        await navigator.clipboard.writeText(val);
-        showToast('Belge özeti kopyalandı!');
-      } catch {
-        showToast('Metni seçip kopyalayabilirsin.');
-      }
-    }
-
-    document.querySelectorAll('.chip').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        currentFilter = btn.dataset.f;
-        render();
-      });
-    });
-
-    function toggleSet(set, key, id, msgOn, msgOff) {
-      if (set.has(id)) {
-        set.delete(id);
-        showToast(msgOff);
-      } else {
-        set.add(id);
-        showToast(msgOn);
-      }
-      localStorage.setItem(key, JSON.stringify([...set]));
-      render();
-    }
-
-    function toggleDone(id) {
-      toggleSet(doneIds, 'ankara_done', id, 'Arandı olarak işaretlendi.', 'İşaret kaldırıldı.');
-    }
-
-    function toggleSaved(id) {
-      toggleSet(savedIds, 'ankara_saved', id, 'Kayıtlılara eklendi.', 'Kayıtlılardan çıkarıldı.');
-    }
-
-    function hideJob(id) {
-      hiddenIds.add(id);
-      localStorage.setItem('ankara_hidden', JSON.stringify([...hiddenIds]));
-      showToast('İlan listeden gizlendi.');
-      render();
-    }
-
-    function waLink(phone, title) {
-      const clean = '90' + phone.replace(/^0/, '');
-      const msg = getTemplate().replace('{ILAN}', title);
-      return `https://wa.me/${clean}?text=${encodeURIComponent(msg)}`;
-    }
-
-    function escapeHtml(str = '') {
-      return str.replace(/[&<>"']/g, c => ({
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, (c) => ({
         '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
       }[c]));
     }
 
-    function isRecent(iso) {
-      if (!iso) return false;
-      return (Date.now() - new Date(iso).getTime()) < 24 * 60 * 60 * 1000;
+    function fmtTime(iso) {
+      if (!iso) return 'Bekleniyor';
+      const d = new Date(iso);
+      if (isNaN(d)) return 'Bekleniyor';
+      return d.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
     }
 
-    function formatFoundTime(iso) {
+    function fmtDateShort(iso) {
       if (!iso) return '';
       const d = new Date(iso);
-      return d.toLocaleDateString('tr-TR', { day: '2-digit', month: 'short' }) + ' ' +
-             d.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+      if (isNaN(d)) return '';
+      return d.toLocaleString('tr-TR', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+    }
+
+    function isRecent(iso) {
+      const d = new Date(iso);
+      return !isNaN(d) && (Date.now() - d.getTime()) < 24 * 60 * 60 * 1000;
+    }
+
+    function toWaPhone(p) {
+      if (!p) return '';
+      let digits = String(p).replace(/\D/g, '');
+      if (digits.startsWith('0')) digits = '90' + digits.slice(1);
+      else if (digits.length === 10 && digits.startsWith('5')) digits = '90' + digits;
+      return digits.startsWith('905') ? digits : '';
     }
 
     function render() {
-      const list = document.getElementById('list');
       const q = document.getElementById('searchInput').value.trim().toLocaleLowerCase('tr-TR');
+      const hiddenCount = allJobs.filter(j => hiddenSet.has(jobKey(j))).length;
 
-      const filtered = allJobs.filter(j => {
-        if (hiddenIds.has(j.id)) return false;
+      const hiddenBar = document.getElementById('hiddenBar');
+      if (hiddenCount > 0) {
+        hiddenBar.style.display = 'flex';
+        document.getElementById('hiddenInfo').textContent = `${hiddenCount} gizlenen ilan var`;
+      } else {
+        hiddenBar.style.display = 'none';
+      }
+
+      const filtered = allJobs.filter((j) => {
+        const key = jobKey(j);
+        if (hiddenSet.has(key)) return false;
+
         if (currentFilter === 'phone' && !j.phone) return false;
-        if (currentFilter === 'saved' && !savedIds.has(j.id)) return false;
-        if (currentFilter === 'done' && !doneIds.has(j.id)) return false;
+        if (currentFilter === 'saved' && !savedSet.has(key)) return false;
+        if (currentFilter === 'called' && !calledSet.has(key)) return false;
         if (['ekskavator', 'loder', 'tir', 'kamyon'].includes(currentFilter) && j.category !== currentFilter) return false;
+
         if (q) {
           const hay = `${j.title} ${j.snippet} ${j.district} ${j.source}`.toLocaleLowerCase('tr-TR');
           if (!hay.includes(q)) return false;
@@ -555,81 +357,136 @@ div:has(> button:nth-of-type(5))::-webkit-scrollbar-thumb {
         return true;
       });
 
-      if (!filtered.length) {
-        const emptyMsg = allJobs.length === 0
-          ? '🚜 İlk otomatik tarama bekleniyor.<br>GitHub Actions sekmesinden <b>"Run workflow"</b> tuşuna basınca Ankara ilanları buraya düşecek.'
-          : 'Bu filtrede eşleşen ilan bulunamadı.';
-        list.innerHTML = `<div class="empty">${emptyMsg}</div>`;
+      const list = document.getElementById('jobsList');
+      if (allJobs.length === 0) {
+        list.innerHTML = `<div class="empty">🚜 Henüz ilan yok. GitHub Actions sekmesinden <b>Run workflow</b> tuşuna basınca Ankara ilanları buraya düşecek.</div>`;
+        return;
+      }
+      if (filtered.length === 0) {
+        list.innerHTML = `<div class="empty">Bu filtrede eşleşen ilan bulunamadı. Üstten <b>Tümü</b> seçebilir veya arama kutusunu temizleyebilirsin.</div>`;
         return;
       }
 
-      list.innerHTML = filtered.map(j => {
-        const isDone = doneIds.has(j.id);
-        const isSaved = savedIds.has(j.id);
-        const canWa = j.phone && j.phone.startsWith('05');
+      const waText = encodeURIComponent(localStorage.getItem(STORE_MSG) || DEFAULT_MSG);
+
+      list.innerHTML = filtered.map((j) => {
+        const key = jobKey(j);
+        const encKey = encodeURIComponent(key);
+        const isSaved = savedSet.has(key);
+        const isCalled = calledSet.has(key);
+        const waPhone = toWaPhone(j.phone);
 
         return `
-          <article class="card ${isDone ? 'done' : ''}">
-            <div class="card-top">
+          <article class="card ${isCalled ? 'called' : ''}">
+            <div class="meta">
               <div class="badges">
-                <span class="badge">${escapeHtml(LABELS[j.category] || j.category)}</span>
-                <span class="badge badge-loc">📍 ${escapeHtml(j.district || 'Ankara')}</span>
-                ${isRecent(j.foundAt) ? '<span class="badge badge-new">YENİ</span>' : ''}
-                ${j.salary ? `<span class="badge badge-salary">💰 ${escapeHtml(j.salary)}</span>` : ''}
+                <span class="badge cat">${esc(CAT_LABELS[j.category] || 'Operatör / Şoför')}</span>
+                <span class="badge dist">📍 ${esc(j.district || 'Ankara Genel')}</span>
+                ${j.salary ? `<span class="badge sal">💰 ${esc(j.salary)}</span>` : ''}
+                ${isRecent(j.foundAt) ? `<span class="badge new">YENİ</span>` : ''}
               </div>
-              <span class="time-tag">${formatFoundTime(j.foundAt)}</span>
+              <span class="date">${esc(fmtDateShort(j.foundAt))}</span>
             </div>
-
-            <h2 class="title">${escapeHtml(j.title)}</h2>
-            <p class="snippet">${escapeHtml(j.snippet || 'Detaylar için ilana dokunun.')}</p>
-            <div class="source">
-              <span>Kaynak: <b>${escapeHtml(j.source)}</b></span>
-              <span>${escapeHtml(j.publishedHint || '')}</span>
-            </div>
-
+            <div class="title">${esc(j.title)}</div>
+            <div class="snippet">${esc(j.snippet)}</div>
+            <div class="source">Kaynak: <b>${esc(j.source || '')}</b></div>
             <div class="actions">
-              ${j.phone ? `<a class="btn btn-call" href="tel:${escapeHtml(j.phone)}">📞 Ara (${escapeHtml(j.phone)})</a>` : ''}
-              ${canWa ? `<a class="btn btn-wa" href="${waLink(j.phone, j.title)}" target="_blank" rel="noopener">💬 WhatsApp</a>` : ''}
-              <a class="btn btn-link" href="${escapeHtml(j.url)}" target="_blank" rel="noopener">🔗 İlana Git</a>
-              <button class="btn btn-mini ${isSaved ? 'saved' : ''}" onclick="toggleSaved('${j.id}')" title="Kaydet">${isSaved ? '★' : '☆'}</button>
-              <button class="btn btn-mini" onclick="toggleDone('${j.id}')" title="Aradım">${isDone ? '✅' : '✓'}</button>
-              <button class="btn btn-mini" onclick="hideJob('${j.id}')" title="Gizle">✕</button>
+              ${j.phone ? `<a class="btn btn-call" href="tel:${esc(j.phone)}">📞 Ara (${esc(j.phone)})</a>` : ''}
+              ${waPhone ? `<a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/${waPhone}?text=${waText}">💬 WhatsApp</a>` : ''}
+              <a class="btn btn-link" target="_blank" rel="noopener" href="${esc(j.url)}">🔗 İlana Git</a>
+              <button class="icon-btn ${isSaved ? 'active-star' : ''}" data-act="save" data-key="${encKey}" title="Kaydet">☆</button>
+              <button class="icon-btn ${isCalled ? 'active-call' : ''}" data-act="call" data-key="${encKey}" title="Aradım">✓</button>
+              <button class="icon-btn" data-act="hide" data-key="${encKey}" title="Gizle">✕</button>
             </div>
           </article>
         `;
       }).join('');
     }
 
-    async function loadJobs(manual = false) {
+    async function loadJobs() {
+      const dot = document.getElementById('statusDot');
+      const statusText = document.getElementById('statusText');
       try {
         const res = await fetch(`jobs.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
-        allJobs = data.jobs || [];
-        secondsLeft = 300;
-        const timeStr = data.updatedAt
-          ? new Date(data.updatedAt).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' })
-          : 'Bekleniyor';
-        document.getElementById('statusText').innerHTML =
-          `<span class="live-dot"></span>${allJobs.length} ilan • Son tarama: ${timeStr}`;
+        allJobs = Array.isArray(data.jobs) ? data.jobs : [];
+        dot.classList.remove('err');
+        statusText.textContent = `${allJobs.length} ilan • Son tarama: ${fmtTime(data.updatedAt)}`;
+        remainingSec = 300;
         render();
-        if (manual) showToast('Liste güncellendi.');
-      } catch {
-        document.getElementById('statusText').textContent = 'Veri okunamadı, tekrar deneniyor...';
+      } catch (e) {
+        dot.classList.add('err');
+        statusText.textContent = 'İlan dosyası okunamadı, tekrar deneniyor...';
       }
     }
 
-    setInterval(() => {
-      secondsLeft--;
-      if (secondsLeft <= 0) {
-        loadJobs(false);
-        secondsLeft = 300;
+    document.getElementById('filterBar').addEventListener('click', (e) => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      render();
+    });
+
+    document.getElementById('jobsList').addEventListener('click', (e) => {
+      const btn = e.target.closest('.icon-btn');
+      if (!btn) return;
+      const key = decodeURIComponent(btn.dataset.key || '');
+      const act = btn.dataset.act;
+      if (act === 'save') {
+        savedSet.has(key) ? savedSet.delete(key) : savedSet.add(key);
+        writeSet(STORE_SAVED, savedSet);
+      } else if (act === 'call') {
+        calledSet.has(key) ? calledSet.delete(key) : calledSet.add(key);
+        writeSet(STORE_CALLED, calledSet);
+      } else if (act === 'hide') {
+        hiddenSet.add(key);
+        writeSet(STORE_HIDDEN, hiddenSet);
       }
-      const m = String(Math.floor(secondsLeft / 60)).padStart(2, '0');
-      const s = String(secondsLeft % 60).padStart(2, '0');
-      document.getElementById('countdownText').textContent = `Oto yenileme: ${m}:${s}`;
+      render();
+    });
+
+    document.getElementById('btnUnhideAll').addEventListener('click', () => {
+      hiddenSet.clear();
+      writeSet(STORE_HIDDEN, hiddenSet);
+      render();
+    });
+
+    document.getElementById('searchInput').addEventListener('input', render);
+    document.getElementById('btnRefresh').addEventListener('click', loadJobs);
+
+    // Modal
+    const modal = document.getElementById('msgModal');
+    const msgText = document.getElementById('msgText');
+    document.getElementById('btnOpenMsg').addEventListener('click', () => {
+      msgText.value = localStorage.getItem(STORE_MSG) || DEFAULT_MSG;
+      modal.classList.add('open');
+    });
+    document.getElementById('btnCloseMsg').addEventListener('click', () => modal.classList.remove('open'));
+    document.getElementById('btnSaveMsg').addEventListener('click', () => {
+      localStorage.setItem(STORE_MSG, msgText.value.trim() || DEFAULT_MSG);
+      modal.classList.remove('open');
+      render();
+    });
+    document.getElementById('btnCopyMsg').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(msgText.value); } catch {}
+    });
+
+    // 5 dakikada bir otomatik yenile
+    setInterval(() => {
+      remainingSec -= 1;
+      if (remainingSec <= 0) {
+        loadJobs();
+      } else {
+        const m = String(Math.floor(remainingSec / 60)).padStart(2, '0');
+        const s = String(remainingSec % 60).padStart(2, '0');
+        document.getElementById('countdown').textContent = `Oto yenileme: ${m}:${s}`;
+      }
     }, 1000);
 
-    loadJobs(false);
+    loadJobs();
   </script>
 </body>
 </html>
