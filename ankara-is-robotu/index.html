@@ -322,6 +322,30 @@
       z-index: 60;
       box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
     }
+  div:has(> button:nth-of-type(5)) {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  scrollbar-width: thin !important;
+  scrollbar-color: #475569 transparent !important;
+  padding-bottom: 8px !important;
+  padding-right: 16px !important;
+}
+div:has(> button:nth-of-type(5))::-webkit-scrollbar {
+  display: block !important;
+  height: 6px !important;
+}
+div:has(> button:nth-of-type(5))::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 999px;
+}
+@media (min-width: 640px) {
+  div:has(> button:nth-of-type(5)) {
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+  }
+}
   </style>
 </head>
 <body>
