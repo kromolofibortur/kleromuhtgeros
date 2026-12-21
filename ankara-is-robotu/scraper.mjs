@@ -6,7 +6,6 @@ const TARGET_EMAIL = (process.env.TARGET_EMAIL || '').trim();
 const MAIL_WEBHOOK_URL = (process.env.MAIL_WEBHOOK_URL || '').trim();
 const DATA_FILE = './jobs.json';
 
-// Serper ücretsiz hesap uyumlu düz aramalar (site: / OR / tırnak yok)
 const QUERIES = [
   { cat: 'ekskavator', q: 'Ankara ekskavatör operatörü iş ilanları' },
   { cat: 'loder', q: 'Ankara loder operatörü iş ilanları' },
@@ -15,23 +14,11 @@ const QUERIES = [
   { cat: 'ekskavator', q: 'Ankara kepçe operatörü tır kamyon şoförü aranıyor facebook' }
 ];
 
-// Sadece gerçek iş ilanı siteleri ve Facebook (haber siteleri otomatik elenir)
 const ALLOWED_JOB_DOMAINS = [
-  'isinolsun.com',
-  'eleman.net',
-  'kariyer.net',
-  'sahibinden.com',
-  'jooble.org',
-  'indeed.com',
-  'iskur.gov.tr',
-  'yenibiris.com',
-  'elemanonline.com.tr',
-  'secretcv.com',
-  'isbul.net',
-  'linkedin.com',
-  'elemanuzmani.com',
-  'eleman.com.tr',
-  'facebook.com'
+  'isinolsun.com', 'eleman.net', 'kariyer.net', 'sahibinden.com', 'jooble.org',
+  'indeed.com', 'iskur.gov.tr', 'yenibiris.com', 'elemanonline.com.tr',
+  'secretcv.com', 'isbul.net', 'linkedin.com', 'elemanuzmani.com',
+  'eleman.com.tr', 'facebook.com'
 ];
 
 const ANKARA_DISTRICTS = [
@@ -54,9 +41,7 @@ const BLOCKED_WORDS = [
 function normalizeUrl(rawUrl) {
   try {
     const u = new URL(rawUrl);
-    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'fbclid', 'gclid'].forEach(p =>
-      u.searchParams.delete(p)
-    );
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'fbclid', 'gclid'].forEach(p => u.searchParams.delete(p));
     return u.toString().replace(/\/$/, '');
   } catch {
     return rawUrl;
@@ -68,19 +53,10 @@ function isRealJobUrl(rawUrl = '') {
     const u = new URL(rawUrl);
     const host = u.hostname.toLowerCase().replace(/^(www|m|mbasic|tr-tr)\./, '');
     const path = u.pathname.toLowerCase();
-
-    if (!ALLOWED_JOB_DOMAINS.some(d => host === d || host.endsWith('.' + d))) {
-      return false;
-    }
-    if (/\/(haber|haberler|blog|rehber|makale|kariyer-rehberi|sozluk|nedir|nasil-olunur|pozisyonlar)\b/.test(path)) {
-      return false;
-    }
-    if (host.endsWith('sahibinden.com') && !path.includes('is-ilanlari') && !path.includes('is-ilani')) {
-      return false;
-    }
-    if (host.endsWith('facebook.com') && /^\/(login|help|policies|watch|reel|marketplace)\b/.test(path)) {
-      return false;
-    }
+    if (!ALLOWED_JOB_DOMAINS.some(d => host === d || host.endsWith('.' + d))) return false;
+    if (/\/(haber|haberler|blog|rehber|makale|kariyer-rehberi|sozluk|nedir|nasil-olunur|pozisyonlar)\b/.test(path)) return false;
+    if (host.endsWith('sahibinden.com') && !path.includes('is-ilanlari') && !path.includes('is-ilani')) return false;
+    if (host.endsWith('facebook.com') && /^\/(login|help|policies|watch|reel|marketplace)\b/.test(path)) return false;
     return true;
   } catch {
     return false;
@@ -89,26 +65,22 @@ function isRealJobUrl(rawUrl = '') {
 
 function isRelevantAnkaraJob(title = '', snippet = '', url = '') {
   if (!isRealJobUrl(url)) return false;
-
   const t = `${title} ${snippet}`.toLocaleLowerCase('tr-TR');
   if (BLOCKED_WORDS.some(w => t.includes(w))) return false;
-
   const blockedMachines = ['forklift', 'vinç operatörü', 'kule vinç', 'forklift operatörü'];
   const hasOwnMachine =
     t.includes('ekskavatör') || t.includes('loder') || t.includes('kepçe') ||
     t.includes('tır') || t.includes('kamyon') || t.includes('çekici') ||
     t.includes('lowbed') || t.includes('hafriyat') || t.includes('maden') ||
     t.includes('iş makinesi') || t.includes('ce ') || t.includes('src');
-
   if (blockedMachines.some(b => t.includes(b)) && !hasOwnMachine) return false;
   return true;
 }
 
 function extractPhone(text = '') {
-  const m = text.match(/(?:\+90|0)?\s*\(?(5\d{2}\vert{}312\vert{}850\vert{}444)\)?[\s.-]*(\d{3})[\s.-]*(\d{2})[\s.-]*(\d{2})/);
+  const m = text.match(/(?:\+90|0)?\s*\(?(5\d{2}|312|850|444)\)?[\s.-]*(\d{3})[\s.-]*(\d{2})[\s.-]*(\d{2})/);
   if (!m) return null;
-  if (m[1] === '444') return `444${m[2]}${m[3]}`;
-  return `0${m[1]}${m[2]}${m[3]}${m[4]}`;
+  return m[1] === '444' ? `444${m[2]}${m[3]}` : `0${m[1]}${m[2]}${m[3]}${m[4]}`;
 }
 
 function extractDistrict(text = '') {
@@ -128,12 +100,8 @@ function detectCategory(text, fallback) {
   const t = text.toLocaleLowerCase('tr-TR');
   if (t.includes('ekskavatör') || t.includes('paletli')) return 'ekskavator';
   if (t.includes('loder') || t.includes('yükleyici')) return 'loder';
-  if (t.includes('tır') || t.includes('tir ') || t.includes('lowbed') || t.includes('çekici') || t.includes('dorse') || t.includes('ce sınıf') || t.includes('ce ehliyet')) {
-    return 'tir';
-  }
-  if (t.includes('kamyon') || t.includes('hafriyat') || t.includes('maden') || t.includes('damper') || t.includes('mikser')) {
-    return 'kamyon';
-  }
+  if (t.includes('tır') || t.includes('tir ') || t.includes('lowbed') || t.includes('çekici') || t.includes('dorse') || t.includes('ce sınıf') || t.includes('ce ehliyet')) return 'tir';
+  if (t.includes('kamyon') || t.includes('hafriyat') || t.includes('maden') || t.includes('damper') || t.includes('mikser')) return 'kamyon';
   return fallback;
 }
 
@@ -181,7 +149,6 @@ async function tryPeekPhone(url) {
 
 async function sendEmail(newJobs) {
   if (!TARGET_EMAIL || newJobs.length === 0) return;
-
   const htmlList = newJobs.map(j => `
     <div style="border:1px solid #ddd;border-radius:8px;padding:12px;margin-bottom:10px;font-family:sans-serif;">
       <div style="font-weight:bold;font-size:15px;">${j.title}</div>
@@ -207,12 +174,7 @@ async function sendEmail(newJobs) {
     await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${RESEND_KEY}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        from: 'Ankara İş Robotu <onboarding@resend.dev>',
-        to: [TARGET_EMAIL],
-        subject,
-        html
-      })
+      body: JSON.stringify({ from: 'Ankara İş Robotu <onboarding@resend.dev>', to: [TARGET_EMAIL], subject, html })
     }).catch(() => {});
   }
 }
@@ -222,7 +184,6 @@ async function run() {
     console.error('SERPER_API_KEY tanımlı değil!');
     process.exit(1);
   }
-
   let existing = [];
   try {
     const raw = await fs.readFile(DATA_FILE, 'utf8');
@@ -230,6 +191,44 @@ async function run() {
   } catch {}
 
   existing = existing.filter(j => isRelevantAnkaraJob(j.title, j.snippet, j.url));
-
   const seenUrls = new Set(existing.map(j => normalizeUrl(j.url)));
   const fresh = [];
+
+  for (const item of QUERIES) {
+    const results = await searchSerper(item);
+    for (const r of results) {
+      if (!r.url || seenUrls.has(r.url)) continue;
+      if (!isRelevantAnkaraJob(r.title, r.snippet, r.url)) continue;
+      seenUrls.add(r.url);
+      const combined = `${r.title} ${r.snippet}`;
+      let phone = extractPhone(combined);
+      if (!phone && fresh.length < 10 && !r.source.includes('facebook.com')) {
+        phone = await tryPeekPhone(r.url);
+      }
+      fresh.push({
+        id: Buffer.from(r.url).toString('base64').replace(/[^a-zA-Z0-9]/g, '').slice(0, 16),
+        title: r.title,
+        url: r.url,
+        snippet: r.snippet,
+        source: r.source,
+        category: detectCategory(combined, item.cat),
+        district: extractDistrict(combined),
+        salary: extractSalary(combined),
+        phone,
+        foundAt: new Date().toISOString()
+      });
+    }
+  }
+
+  const merged = [...fresh, ...existing].slice(0, 150);
+  await fs.writeFile(DATA_FILE, JSON.stringify({ updatedAt: new Date().toISOString(), count: merged.length, jobs: merged }, null, 2));
+
+  if (fresh.length > 0) {
+    await sendEmail(fresh);
+    console.log(`${fresh.length} yeni iş ilanı eklendi (toplam ${merged.length}).`);
+  } else {
+    console.log(`Yeni ilan yok (mevcut temiz ilan: ${merged.length}).`);
+  }
+}
+
+run();
