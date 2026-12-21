@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-21T20:04:50.108Z",
-  "count": 14,
+  "updatedAt": "2026-12-21T21:07:52.916Z",
+  "count": 16,
   "jobs": [
+    {
+      "id": "6aeaa6385e815926",
+      "title": "Tır Şoförü İş İlanları",
+      "url": "https://www.facebook.com/groups/3480801038801586/posts/4588677754680570",
+      "snippet": "ElegantRhino696 ▻ Tır Şoförü İş İlanları ... SELAMIN ALEKUM İŞ ARIYORUM 17 YILDIR TIR ŞOFÖRÜYÜM 1360 ACIK TENTELI FARK ETMEZ ANKARA KEÇİÖREN YAŞIYORUM 0530 741 ...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Keçiören",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-21T21:07:48.904Z"
+    },
+    {
+      "id": "3c8d8869cfe305c1",
+      "title": "ankara mamak cebeci dikimevi hacettepe abidinpaşa ...",
+      "url": "https://www.facebook.com/groups/394701464064408/posts/3322295507971641",
+      "snippet": "ANKARA MAMAK CEBECİ DİKİMEVİ HACETTEPE ABİDİNPAŞA OTURAN ŞOFÖR ARANIYOR •PERSONEL SERVİS TAŞIMA İŞİ YAPACAK ŞOFÖR ARANIYOR. •2025 MODEL ARAÇ •HAFTADA...",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Mamak",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-21T21:07:52.916Z"
+    },
     {
       "id": "1119c7bdcb846b06",
       "title": "Selam hayırlı işler dilerim Ankara da iş arıyorum ekskavatör ...",
