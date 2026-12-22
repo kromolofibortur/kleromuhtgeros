@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-22T20:31:08.330Z",
-  "count": 24,
+  "updatedAt": "2026-12-22T21:26:05.639Z",
+  "count": 25,
   "jobs": [
+    {
+      "id": "3a4e628f51c5ec73",
+      "title": "Ankara Tır Şoförü İş İlanları",
+      "url": "https://www.isbul.net/is-ilanlari/ankara/tir-soforu",
+      "snippet": "Ankara Tır Şoförü iş ilanlarını ilçe ve çalışma şekline göre inceleyin. Ankara'da Tır Şoförü olarak iş arıyorsanız isbul.net'te hemen başvurabilirsiniz.",
+      "source": "isbul.net",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-22T21:25:59.975Z"
+    },
     {
       "id": "32425f59b28e7b1b",
       "title": "DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI",
