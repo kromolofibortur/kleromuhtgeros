@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-24T19:20:33.095Z",
-  "count": 41,
+  "updatedAt": "2026-12-24T20:04:03.861Z",
+  "count": 42,
   "jobs": [
+    {
+      "id": "93d73b0e7cb59eb7",
+      "title": "Ekibimize Katılacak Şoför Arkadaşlar Arıyoruz!",
+      "url": "https://www.facebook.com/groups/1648356688802880/posts/4108080176163840",
+      "snippet": "Ekibimize Katılacak Şoför Arkadaşlar Arıyoruz! Ankara da asfalt işlerimizde bizimle birlikte çalışacak, kepçe operatörü arayışımız mevcuttur.",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-24T20:04:03.861Z"
+    },
     {
       "id": "b717607d25e97793",
       "title": "C ehliyet evraklar tam kamyon şoförlük işi arıyorum ...",
