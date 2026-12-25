@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-25T14:15:05.633Z",
-  "count": 48,
+  "updatedAt": "2026-12-25T15:07:59.985Z",
+  "count": 49,
   "jobs": [
+    {
+      "id": "769fed306636547e",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=1421",
+      "snippet": "İş Makineleri Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, Ülke Geneli Başvuru",
+      "source": "esube.iskur.gov.tr",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-25T15:07:53.996Z"
+    },
     {
       "id": "03b94a25e2c68763",
       "title": "Ankara da ikamet eden tecrübeli açık tır şoförü aranıyor ...",
