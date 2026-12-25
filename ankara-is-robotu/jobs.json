@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-25T15:07:59.985Z",
-  "count": 49,
+  "updatedAt": "2026-12-25T16:05:01.545Z",
+  "count": 51,
   "jobs": [
+    {
+      "id": "ef8fc298ccf05344",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=4226",
+      "snippet": "Şoför-Yük Taşıma. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-25T16:04:56.119Z"
+    },
+    {
+      "id": "dff81e39de273c2f",
+      "title": "Selamın aleyküm abilerim beko loder operatörüyüm ...",
+      "url": "https://www.facebook.com/groups/1648356688802880/posts/4107912036180654",
+      "snippet": "8m · Public · Ekibimize Katılacak Şoför Arkadaşlar Arıyoruz! Ankara da asfalt işlerimizde bizimle birlikte çalışacak, kepçe operatörü arayışımız mevcuttur.",
+      "source": "facebook.com",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-25T16:05:01.545Z"
+    },
     {
       "id": "769fed306636547e",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
