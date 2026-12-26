@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-26T13:36:47.713Z",
-  "count": 56,
+  "updatedAt": "2026-12-26T14:23:34.106Z",
+  "count": 58,
   "jobs": [
+    {
+      "id": "d833f725a816c57b",
+      "title": "İş ARIYORUM BORAN ÖZDEMİR DENEYİMLİ TIR/ AĞIR ...",
+      "url": "https://www.facebook.com/groups/679407928838970/posts/29874234218929620",
+      "snippet": "İş ARIYORUM BORAN ÖZDEMİR DENEYİMLİ TIR/ AĞIR VASITA ŞOFÖRÜ ANKARA ANKARA/KEÇİÖREN KEÇİÖREN 23 23 YAŞINDA CEEHLİYET CE EHLİYET SRC 3 PSİKOTEKNİK ŞEHİR...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Keçiören",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-26T14:23:28.449Z"
+    },
+    {
+      "id": "a35372b89c3497f1",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=4225&il=6",
+      "snippet": "Şoför (Yolcu Taşıma). İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 2 Açık Pozisyon, İlçe Geneli Başvuru ( ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-26T14:23:29.424Z"
+    },
     {
       "id": "a9d85047b294cfad",
       "title": "TIR VE KAMYON ŞOFÖRLERi İŞ İLANLARI",
