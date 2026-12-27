@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-27T15:28:13.902Z",
-  "count": 64,
+  "updatedAt": "2026-12-27T16:00:11.190Z",
+  "count": 65,
   "jobs": [
+    {
+      "id": "b875805a484294fd",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=13879",
+      "snippet": "Kamyon Şoförü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 25 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-27T16:00:07.260Z"
+    },
     {
       "id": "b4d41d8d65826561",
       "title": "TIR ŞOFÖR İŞ İLANLARI",
