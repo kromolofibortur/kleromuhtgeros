@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-28T17:37:24.802Z",
-  "count": 89,
+  "updatedAt": "2026-12-28T18:35:34.113Z",
+  "count": 94,
   "jobs": [
+    {
+      "id": "5f81195dded1c607",
+      "title": "KEPÇE OPERATÖRLERİ İŞ İLANLARI",
+      "url": "https://www.facebook.com/groups/1648356688802880/posts/4086052821699909",
+      "snippet": "Cemal Erdin ▻ KEPÇE OPERATÖRLERİ İŞ İLANLARI. 12w · Public · Ankara TOKİ'de çalışacak ekskavatör operatörü aranıyor çalışmak isteyen arkadaşlar bu numar ...",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-28T18:35:27.460Z"
+    },
+    {
+      "id": "67e789c5a0a8b8cb",
+      "title": "ankara akyurt\"ta ikamet eden tecrübeli uzunyol otobüs ve ...",
+      "url": "https://www.facebook.com/groups/679407928838970/posts/30064809383205435",
+      "snippet": "ANKARA AKYURT\"TA İKAMET EDEN TECRÜBELİ UZUNYOL OTOBÜS VE KAMYON ŞOFÖRÜ BOŞTADIR SÜREKLİ ÇALIŞABİLECEĞİ İŞ ARIYOR 05366649871.",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Akyurt",
+      "salary": null,
+      "phone": "05366649871",
+      "foundAt": "2026-12-28T18:35:31.744Z"
+    },
+    {
+      "id": "198a5688b505e86c",
+      "title": "Kamyon Şoförü - INDEXSA TEKSTIL İş İlanı - 09.12.2026",
+      "url": "https://www.isbul.net/is-ilani/indexsa-tekstil-san-ticltdsti-kamyon-soforu-102136",
+      "snippet": "Hafriyat ve malzeme sevkiyatı yapan şirketimizde iş günü, sabah şantiye sahasında araç kontrolüyle başlar. Ardından damperli kamyonla kum, çakıl ve hafriyat ...",
+      "source": "isbul.net",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-28T18:35:32.701Z"
+    },
+    {
+      "id": "43be9342be8d5042",
+      "title": "DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI",
+      "url": "https://www.facebook.com/groups/817270775043375/posts/28595208553489557",
+      "snippet": "Yusuf Göçmen ▻ DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI. 6h · Public ...",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-28T18:35:32.701Z"
+    },
+    {
+      "id": "c788c1fbd66aa713",
+      "title": "AYZA YEM TARIM HAYVANCILIK Ağır Vasıta Şoförü İş İlanı",
+      "url": "https://www.kariyer.net/is-ilani/ayza-yem-tarim-hayvancilik-agir-vasita-soforu-4620675",
+      "snippet": "İş İlanı Hakkında · En az ilköğretim, tercihen lise mezunu, · Ağır vasıta araç kullanımında tercihen en az 2 yıl deneyimli, · CE veya eşdeğer sınıf sürücü ...",
+      "source": "kariyer.net",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-28T18:35:34.113Z"
+    },
     {
       "id": "4b09dce5b5c9dd85",
       "title": "YGS iş MAKİNELERİ- FIRSATI KAMPANYA 1.8 TON Mİ ...",
