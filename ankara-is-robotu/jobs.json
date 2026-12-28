@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-28T15:39:12.137Z",
-  "count": 82,
+  "updatedAt": "2026-12-28T16:40:08.024Z",
+  "count": 88,
   "jobs": [
+    {
+      "id": "0eb9e85083dce41a",
+      "title": "Adr Yapı Hafriyat İş İlanı - 19 Aralık 2026",
+      "url": "https://tr.indeed.com/q-adr-yap%C4%B1-hafriyat-is-ilanlari.html",
+      "snippet": "Adr yapı hafriyat işleri · Ekskavatör Operatörü · Saha Mühendisi · Kasiyer · Şantiye Şefi · Teknik Ofis Mühendisi · Proje Mimarı · Harita Teknikeri / Topoğraf · Teknik ...",
+      "source": "tr.indeed.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-28T16:39:59.134Z"
+    },
+    {
+      "id": "49c8db34ac16caf4",
+      "title": "Ankara da asfalt işlerimizde bizimle birlikte çalışacak ...",
+      "url": "https://www.facebook.com/groups/1025907245152516/posts/1803778687365364",
+      "snippet": "Ankara da asfalt işlerimizde bizimle birlikte çalışacak, kepçe operatörü arayışımız mevcuttur. Telefon: 0532 170 25 21 Turan Alp Other posts وظائف لكل التخصصات",
+      "source": "facebook.com",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "05321702521",
+      "foundAt": "2026-12-28T16:40:00.606Z"
+    },
+    {
+      "id": "cb466fc662c8b009",
+      "title": "Bursa Tır Şoförü İş İlanı - 25 Aralık 2026",
+      "url": "https://tr.indeed.com/q-t%C4%B1r-%C5%9Eof%C3%B6r%C3%BC-l-bursa-is-ilanlari.html",
+      "snippet": "Bursa Gemlik'te bulunan garajımız için; Tır şoförlüğü konusunda tecrübeli, Tercihen konteyner taşımacılığı yapmış, Tır kullanım ehliyeti olan, Psikoteknik, ...",
+      "source": "tr.indeed.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-28T16:40:02.586Z"
+    },
+    {
+      "id": "9a27cb9391246996",
+      "title": "İkamet ankara sincan tır şöförüyüm şehir içi uzun yol ...",
+      "url": "https://www.facebook.com/groups/679407928838970/posts/30317004141319290",
+      "snippet": "İkamet ankara sincan tır şöförüyüm şehir içi uzun yol farketmez iş arıyorum 0537 210 79 42 · Other posts · Gölbaşı 29 Luk servis şoförü aranmaktadır +905323956294.",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Sincan",
+      "salary": null,
+      "phone": "05372107942",
+      "foundAt": "2026-12-28T16:40:02.586Z"
+    },
+    {
+      "id": "89d0c47c9af05d2a",
+      "title": "Solition global of logistic Tır Şoförü İş İlanı - 18.12.2026",
+      "url": "https://isinolsun.com/is-ilani/tir-soforu-solition-global-of-logistic-0ioj18825DE47D824ABAAC6839BBA8F288A7",
+      "snippet": "Solition global of logistic firması, ekibini güçlendirmek amacıyla Tır Şoförü pozisyonunda çalışacak yeni bir ekip arkadaşı aramaktadır. Solition global of ...",
+      "source": "isinolsun.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-28T16:40:06.088Z"
+    },
+    {
+      "id": "fa50bf4a80be2edb",
+      "title": "■ İSTANBUL İŞ İLANLARI ■ ANKARA ...",
+      "url": "https://www.facebook.com/groups/1259230032279273/posts/1684704353065170",
+      "snippet": "İŞ İLANI: KAMYON, PERSONEL SERVİS ŞOFÖRÜ VE FORKLİFT OPERATÖRÜ İş Tanımı: Şirketimizin sevkiyat, depo ve personel ulaşım süreçlerinde aktif görev alacak, hem ...",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-28T16:40:08.024Z"
+    },
     {
       "id": "bfb689ea1f74518c",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
