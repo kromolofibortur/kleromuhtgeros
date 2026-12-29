@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-29T22:58:48.232Z",
-  "count": 118,
+  "updatedAt": "2026-12-29T23:29:49.576Z",
+  "count": 120,
   "jobs": [
+    {
+      "id": "851d2bb9295d57bc",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=3305",
+      "snippet": "Kamyonet Şoförü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 3 Açık Pozisyon, İl Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-29T23:29:47.111Z"
+    },
+    {
+      "id": "3117426a19916af0",
+      "title": "Ankara'da ikamet eden merkezi ostim, ş.dışı açık kasa 13 ...",
+      "url": "https://www.facebook.com/groups/1038054604665916/posts/1744346090703427",
+      "snippet": "Ankara'da ikamet eden merkezi ostim, ş.dışı açık kasa 13,60 tır şoför ihtiyacımız vardır. Tel . 0 543 380 08 06 ; Emrah Savaş ▻ TIR ŞOFÖR İŞ İLANLARI. 15h · ...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ostim",
+      "salary": null,
+      "phone": "05433800806",
+      "foundAt": "2026-12-29T23:29:48.527Z"
+    },
     {
       "id": "d2b8befc22a1753a",
       "title": "Eskisehir Şoför,operatör İş İlanı - 29 Aralık 2026",
