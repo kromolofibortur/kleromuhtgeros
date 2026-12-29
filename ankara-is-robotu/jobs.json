@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-29T22:03:02.949Z",
-  "count": 117,
+  "updatedAt": "2026-12-29T22:58:48.232Z",
+  "count": 118,
   "jobs": [
+    {
+      "id": "d2b8befc22a1753a",
+      "title": "Eskisehir Şoför,operatör İş İlanı - 29 Aralık 2026",
+      "url": "https://tr.indeed.com/q-%C5%9Eof%C3%B6r,operat%C3%B6r-l-eskisehir-is-ilanlari.html",
+      "snippet": "Eskisehir konumundaki 2 açık Şoför,operatör iş ilanı dünyanın en büyük iş sitesi Indeed.com adresinde.",
+      "source": "tr.indeed.com",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-29T22:58:47.579Z"
+    },
     {
       "id": "eaa2c19ff9f383b6",
       "title": "Türkiye İş Kurumu - Açık İş İlanları",
