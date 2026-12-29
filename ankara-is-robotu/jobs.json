@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-29T05:42:29.232Z",
-  "count": 100,
+  "updatedAt": "2026-12-29T07:01:58.269Z",
+  "count": 101,
   "jobs": [
+    {
+      "id": "08f45edbd01f3ef2",
+      "title": "Akşam 19:00 gece çıkış en son 00:15 olacak şekilde gece işi ...",
+      "url": "https://www.facebook.com/groups/679407928838970/posts/30124773027209070",
+      "snippet": "Other posts · Ankara frigo kasa aracımıza şoför aramaktayız . · Ankara da ikamet eden tecrübeli açık tır şoförü aranıyor detaylı bilgi için lütfen arayınız 0501 ...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-29T07:01:56.511Z"
+    },
     {
       "id": "316df4e656525fbd",
       "title": "Ankara'da ikamet eden tecrübeli evrakları tam şehirler ...",
