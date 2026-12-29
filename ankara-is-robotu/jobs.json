@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-29T14:20:45.191Z",
-  "count": 107,
+  "updatedAt": "2026-12-29T15:15:13.852Z",
+  "count": 112,
   "jobs": [
+    {
+      "id": "f62569e09b06dbe4",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/istihdam/AcikIsIlanAra.aspx?mid=4565",
+      "snippet": "İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 6 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma Yeri: ANKARA ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-29T15:15:05.852Z"
+    },
+    {
+      "id": "023dc543495ee42f",
+      "title": "Ankara ETİMKENT 8 Daimi Personel Alacak ...",
+      "url": "https://www.facebook.com/61595274330095/videos/ankara-etimkent-8-daimi-personel-alacak-etimkent-a%C5%9F-etimesgutta-3-marangoz-ve-bi/2070809676958713",
+      "snippet": "Ankara ETİMKENT 8 Daimi Personel Alacak ETİMKENT A.Ş., Etimesgut'ta 3 marangoz ve birer demir doğramacı, elektrik-elektronik mühendisi, loder operatörü, ...",
+      "source": "facebook.com",
+      "category": "loder",
+      "district": "Etimesgut",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-29T15:15:07.932Z"
+    },
+    {
+      "id": "c1126b93d97411fd",
+      "title": "Çerkezköy Şöför İş İlanı - 29 Aralık 2026",
+      "url": "https://tr.indeed.com/q-%C5%9E%C3%B6f%C3%B6r-l-%C3%87erkezk%C3%B6y-is-ilanlari.html",
+      "snippet": "ÇERKEZKÖY şubemiz için yemek dağıtımı, ekipman sevkiyatlarımızı titizlikle yürütecek Şoför arayışımız bulunmaktadır. Kurumsal müşterilere (fabrikalar ...",
+      "source": "tr.indeed.com",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-29T15:15:10.108Z"
+    },
+    {
+      "id": "5950d5c319e4049e",
+      "title": "MERSİN BÜYÜKŞEHİR BELEDİYESİ 40 İTFAİYE ERİ ALIMI ...",
+      "url": "https://www.facebook.com/rifatsen/videos/mersin-b%C3%BCy%C3%BCk%C5%9Fehir-belediyesi-40-itfaiye-eri-alimi-yapacak-mersin-mersin-b%C3%BCy%C3%BCk%C5%9Feh/1166059945907454",
+      "snippet": "MERSİN AKDENİZ BELEDİYESİ 20 DAİMİ KAMYON ŞOFÖRÜ ALACAK Mersin Akdeniz Belediyesi iştiraki Akdeniz Belediyesi Personel AŞ ... Şti., 1 kepçe operatörü alacak...",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-29T15:15:13.852Z"
+    },
+    {
+      "id": "1f2bc69d400034c9",
+      "title": "HATAY İş ARIYORUM FORKLİFT OPERATÖRÜ 2 YIL ...",
+      "url": "https://www.facebook.com/groups/224669689734930/posts/1472760228259197",
+      "snippet": "HATAY İş ARIYORUM FORKLİFT OPERATÖRÜ 2 YIL FORKLİFT TECRÜBESİ HATAY'DA İş ARIYORUM E SRC 1-2-3-4 BELGELERİ MEVCUT D1 SÜRÜCÜ BELGESİ (EHLİYET) KULE VİNÇ...",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-29T15:15:13.852Z"
+    },
     {
       "id": "cbd3901dc90bb289",
       "title": "Acil Ankara da yatılı iş arıyorum sabıka ve kötü alışkanlık yok ...",
