@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-29T18:06:20.189Z",
-  "count": 115,
+  "updatedAt": "2026-12-29T19:25:34.700Z",
+  "count": 116,
   "jobs": [
+    {
+      "id": "7674f4b9a36f47f8",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=13879&il=16",
+      "snippet": "Kamyon Şoförü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma Yeri ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-29T19:25:32.057Z"
+    },
     {
       "id": "cec4c9ac374cf5a0",
       "title": "Ankara k ören emekli şoför her belgem var 530 595 o6 38",
