@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-29T21:09:43.697Z",
-  "count": 116,
+  "updatedAt": "2026-12-29T22:03:02.949Z",
+  "count": 117,
   "jobs": [
+    {
+      "id": "eaa2c19ff9f383b6",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=3376",
+      "snippet": "Kepçeli Araç Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İlçe Geneli Başvuru",
+      "source": "esube.iskur.gov.tr",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-29T22:02:58.519Z"
+    },
     {
       "id": "7674f4b9a36f47f8",
       "title": "Türkiye İş Kurumu - Açık İş İlanları",
