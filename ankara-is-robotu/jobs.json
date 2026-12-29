@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-29T12:07:11.602Z",
-  "count": 105,
+  "updatedAt": "2026-12-29T13:30:02.619Z",
+  "count": 106,
   "jobs": [
+    {
+      "id": "26b83d51ee994291",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=4226&il=9",
+      "snippet": "Şoför-Yük Taşıma. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 2 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-29T13:30:01.956Z"
+    },
     {
       "id": "933a638094d92dbc",
       "title": "kurum bilgileri",
