@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-29T01:40:09.003Z",
-  "count": 97,
+  "updatedAt": "2026-12-29T03:53:16.175Z",
+  "count": 99,
   "jobs": [
+    {
+      "id": "4084e2352a42ca43",
+      "title": "malatya su ve kanalizasyon idaresi personel a.ş.",
+      "url": "https://www.iskur.gov.tr/medya/yvcccolh/malatya-su-ve-kanalizasyon-idaresi-personel-a%C5%9F.pdf",
+      "snippet": "Meslek Adı: Ekskavatör Operatörü (8342.07). Niteliği (Geçici/Daimi): Belirsiz Süreli. Başvuru Tarihleri: 23.12.2026 - 27.12.2026. Başvuru Adresi: personelas ...",
+      "source": "iskur.gov.tr",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-29T03:53:09.379Z"
+    },
+    {
+      "id": "abefc82070d78afa",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/istihdam/AcikIsIlanAra.aspx?il=42&ilce=22",
+      "snippet": "Bağlantıyı Kopyala. Beko Loder (Kazıcı - Yükleyici) Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı",
+      "source": "esube.iskur.gov.tr",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-29T03:53:12.922Z"
+    },
     {
       "id": "51f300f250409faf",
       "title": "TIR VE KAMYON ŞOFÖRLERi İŞ İLANLARI",
