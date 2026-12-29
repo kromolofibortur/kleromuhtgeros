@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-29T11:15:20.367Z",
-  "count": 103,
+  "updatedAt": "2026-12-29T12:07:11.602Z",
+  "count": 105,
   "jobs": [
+    {
+      "id": "933a638094d92dbc",
+      "title": "kurum bilgileri",
+      "url": "https://www.iskur.gov.tr/medya/hxmo3uh4/etimkent-30112026-tarihli-yaz%C4%B1-kamu-ilan%C4%B1.pdf",
+      "snippet": "Meslek.: Loder Operatörü. Niteliği (Geçici/Daimi): Daimi. Açık İş Sayısı: (1). Deneyim Süresi: Başvuru Tarihleri: 2.12.2026-3.12.2026. Başvuru Adresi ...",
+      "source": "iskur.gov.tr",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-29T12:07:05.355Z"
+    },
+    {
+      "id": "bc8485918a4cbebb",
+      "title": "Msg Lojistik nak.pet.gıda teks.inş.elk.ith.ihr.s Tır Şoförü İş İlanı",
+      "url": "https://isinolsun.com/is-ilani/tir-soforu-msg-lojistik-nakpetgida-teksinselkithihrs-0iojEC5AFA963C6F4A61B3CCB70A42CA3AE8",
+      "snippet": "Msg Lojistik nak.pet.gıda teks.inş.elk.ith.ihr.s firması, ekibini güçlendirmek amacıyla Tır Şoförü pozisyonunda çalışacak yeni bir ekip arkadaşı aramaktadır.",
+      "source": "isinolsun.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-29T12:07:09.898Z"
+    },
     {
       "id": "190436803e7afbb4",
       "title": "İkamet ankara sincan tır şöförüyüm şehir içi uzun yol ...",
