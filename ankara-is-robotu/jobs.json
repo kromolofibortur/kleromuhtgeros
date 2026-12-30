@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-30T12:37:01.558Z",
-  "count": 123,
+  "updatedAt": "2026-12-30T13:49:16.265Z",
+  "count": 126,
   "jobs": [
+    {
+      "id": "1aebe173538d7cbe",
+      "title": "Konak Şoför İş İlanı - 29 Aralık 2026",
+      "url": "https://tr.indeed.com/q-%C5%9Eof%C3%B6r-l-konak-is-ilanlari.html",
+      "snippet": "Konak konumundaki 15 açık Şoför iş ilanı dünyanın en büyük iş sitesi Indeed.com adresinde.",
+      "source": "tr.indeed.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-30T13:49:14.079Z"
+    },
+    {
+      "id": "98a860e48e158367",
+      "title": "TIR VE KAMYON ŞOFÖRLERi İŞ İLANLARI",
+      "url": "https://www.facebook.com/groups/1219800241699277/posts/3128826147463334",
+      "snippet": "OCR: ÇUBUK- - SERVİS ŞOFORORU Pozisyon: Servis Şoförü 明 Firma: Özel Taşıma Lokasyon: Çubuk, Ankara 60.000 TL MAAŞ ARAÇ VE ÇALIŞMA KOŞULLARI 27 kişilik ...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Çubuk",
+      "salary": "60.000 TL",
+      "phone": null,
+      "foundAt": "2026-12-30T13:49:14.079Z"
+    },
+    {
+      "id": "32fb1be97481f9f5",
+      "title": "Şoför / Şoför aranıyor sahibinden.comda - 1358977860",
+      "url": "https://www.sahibinden.com/ilan/is-ilanlari-lojistik-tasima-sofor-sofor-araniyor-1358977860/detay",
+      "snippet": "ŞOFÖR ARANIYOR ; İlan Tarihi: 28 Aralık 2026 ; İlan No: 1358977860 ; İl / İlçe: Ankara / Kahramankazan ; İş Alanı: Lojistik & Taşıma ; Pozisyon: Şoför.",
+      "source": "sahibinden.com",
+      "category": "ekskavator",
+      "district": "Kahramankazan",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-30T13:49:16.265Z"
+    },
     {
       "id": "30da1318ff93999f",
       "title": "Yeni Ümit İş Makinası Operatörlük Kursu Güçlü iş makinelerini ...",
