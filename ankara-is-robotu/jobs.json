@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T07:57:06.759Z",
-  "count": 121,
+  "updatedAt": "2026-12-30T08:47:33.737Z",
+  "count": 122,
   "jobs": [
+    {
+      "id": "d521c15ba91aabff",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/istihdam/AcikIsIlanAra.aspx?il=45&ilce=527",
+      "snippet": "Yükleyici (Loder) Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İlçe Geneli Başvuru",
+      "source": "esube.iskur.gov.tr",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-30T08:47:31.127Z"
+    },
     {
       "id": "580225251a997d8c",
       "title": "Türkiye İş Kurumu - Açık İş İlanları",
