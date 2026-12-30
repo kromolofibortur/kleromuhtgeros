@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T14:42:10.138Z",
-  "count": 126,
+  "updatedAt": "2026-12-30T15:39:22.746Z",
+  "count": 127,
   "jobs": [
+    {
+      "id": "04304d14f38942ea",
+      "title": "İzmir Tır, Kamyon İş İlanı - 30 Aralık 2026",
+      "url": "https://tr.indeed.com/q-t%C4%B1r,-kamyon-l-%C4%B0zmir-is-ilanlari.html",
+      "snippet": "Kamyon Şoförü. City Lojistik. Bornova. Teslimat belgelerini eksiksiz şekilde ... Ankara konumundaki City Gross ilanlarıKemalpaşa konumundaki tüm iş ...",
+      "source": "tr.indeed.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-30T15:39:22.128Z"
+    },
     {
       "id": "1aebe173538d7cbe",
       "title": "Konak Şoför İş İlanı - 29 Aralık 2026",
