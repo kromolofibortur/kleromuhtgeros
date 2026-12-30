@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T01:35:30.306Z",
-  "count": 120,
+  "updatedAt": "2026-12-30T02:41:26.000Z",
+  "count": 121,
   "jobs": [
+    {
+      "id": "580225251a997d8c",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/istihdam/AcikIsIlanAra.aspx?mid=8076",
+      "snippet": "Kara Tankeri Operatörü (Tehlikeli Madde Taşımacılığı). İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 3 Açık ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-30T02:41:21.292Z"
+    },
     {
       "id": "851d2bb9295d57bc",
       "title": "Türkiye İş Kurumu - Açık İş İlanları",
