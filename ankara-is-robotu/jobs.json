@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T21:10:03.658Z",
+  "updatedAt": "2026-12-31T21:59:57.191Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "be1d733d2e8bfd82",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=2807",
+      "snippet": "Ekskavatör(Kazıma ve Yükleme) Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 15 Açık Pozisyon, Ülke ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-31T21:59:50.016Z"
+    },
+    {
+      "id": "760321ca96a711e2",
+      "title": "Ankara ve çevresinde İki beko loder operatörü boştayız alt ...",
+      "url": "https://www.facebook.com/groups/770460209656009/posts/29580121471596499",
+      "snippet": "Ankara ve çevresinde İki beko loder operatörü boştayız alt yapı üst yapı farketmez 05339112418 bu numaradan ulaşabilirsiniz ; Kasim Karakaya ▻ OPARATÖR İŞ ...",
+      "source": "facebook.com",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "05339112418",
+      "foundAt": "2026-12-31T21:59:53.785Z"
+    },
     {
       "id": "acc11c2fc37c00ed",
       "title": "SSelamün aleyküm Ankara içi tır damperli iş ariyorumm ...",
@@ -1777,30 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-21T19:19:07.636Z"
-    },
-    {
-      "id": "b366062c27d4a6e9",
-      "title": "Kamyon, Personel Servis Şoförü ve Forklift Operatörü** ** ...",
-      "url": "https://www.facebook.com/groups/2247597245620182/posts/3020556468324252",
-      "snippet": "İŞ İLANI: Kamyon, Personel Servis Şoförü ve Forklift Operatörü Konum: ASO 2. Organize Sanayi Bölgesi, Ankara Sektör: Alüminyum ASO 2. OSB'de alüminyum ...",
-      "source": "facebook.com",
-      "category": "kamyon",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-21T19:19:12.226Z"
-    },
-    {
-      "id": "d757d428c31197d8",
-      "title": "Ankara TOKİ'de çalışacak ekskavatör operatörü aranıyor ...",
-      "url": "https://www.facebook.com/groups/1648356688802880/posts/3992099751095217",
-      "snippet": "Ankara TOKİ'de çalışacak ekskavatör operatörü aranıyor çalışmak isteyen arkadaşlar bu numar ulaşabilir çevre düzenlemesi yapıyoruz işi anlayan bilen 8 6 çalışma ...",
-      "source": "facebook.com",
-      "category": "ekskavator",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-21T18:51:11.297Z"
     }
   ]
 }
