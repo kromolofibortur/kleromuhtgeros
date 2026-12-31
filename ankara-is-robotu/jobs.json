@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T09:43:12.347Z",
-  "count": 139,
+  "updatedAt": "2026-12-31T10:40:30.832Z",
+  "count": 141,
   "jobs": [
+    {
+      "id": "78d9c0a53194de5d",
+      "title": "DETAYLI BİLGİ İÇİN",
+      "url": "https://www.facebook.com/groups/1025907245152516/posts/1811105693299330",
+      "snippet": "Ankara da asfalt işlerimizde bizimle birlikte çalışacak, kepçe operatörü arayışımız mevcuttur. Ücret ve tüm detaylar için aşağıdaki numaradan bize ...",
+      "source": "facebook.com",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-31T10:40:28.203Z"
+    },
+    {
+      "id": "a40233c2b89739a9",
+      "title": "Osmaniye ikametim tır şoförüyüm sefer veya sürekli ...",
+      "url": "https://www.facebook.com/groups/817270775043375/posts/28021048887572196",
+      "snippet": "İş arıyorum Selamın aleyküm c ehliyetim var src piskoteknik var Ankara içi veya şehirler arası kamyon şöförü ihtiyacı olan arayabilirmi 05363868017.",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "05363868017",
+      "foundAt": "2026-12-31T10:40:30.832Z"
+    },
     {
       "id": "fc2259b9ba1089bd",
       "title": "Türkiye İş Kurumu - Açık İş İlanları",
