@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T15:38:38.563Z",
-  "count": 148,
+  "updatedAt": "2026-12-31T16:38:54.666Z",
+  "count": 150,
   "jobs": [
+    {
+      "id": "7e256b2f815a432a",
+      "title": "Silivri Tır Şoförü İş İlanı - 28 Aralık 2026",
+      "url": "https://tr.indeed.com/q-t%C4%B1r-%C5%9Eof%C3%B6r%C3%BC-l-silivri-is-ilanlari.html",
+      "snippet": "C sınıfı sürücü belgesine sahip ve aktif olarak kamyon/ticari araç kullanabilen. SRC belgesine sahip (Psikoteknik belgesi olması tercih sebebidir).",
+      "source": "tr.indeed.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-31T16:38:53.219Z"
+    },
+    {
+      "id": "61c1e93497029982",
+      "title": "SSelamün aleyküm Ankara içi tır damperli iş ariyorumm ...",
+      "url": "https://www.facebook.com/groups/817270775043375/posts/28154895750854175",
+      "snippet": "İş arıyorum Selamın aleyküm c ehliyetim var src piskoteknik var Ankara içi veya şehirler arası kamyon şöförü ihtiyacı olan arayabilirmi 05363868017 ... Şanlıurfa ...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "05363868017",
+      "foundAt": "2026-12-31T16:38:54.665Z"
+    },
     {
       "id": "075f36adeba99acd",
       "title": "Bu guruplar, işverenlerden çok iş arayanlar grubu olmus. ...",
