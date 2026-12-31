@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T01:50:01.515Z",
-  "count": 129,
+  "updatedAt": "2026-12-31T02:40:55.144Z",
+  "count": 131,
   "jobs": [
+    {
+      "id": "3e41324889e4bfa7",
+      "title": "Ankara'da ikamet eden tecrübeli evrakları tam şehirler ...",
+      "url": "https://www.facebook.com/groups/1288342384549135/posts/30007292678894056",
+      "snippet": "Ankara'da ikamet eden tecrübeli evrakları tam şehirler arası açık tır şoförü aranıyor . 05066934881 · Other posts ·.",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "05066934881",
+      "foundAt": "2026-12-31T02:40:52.538Z"
+    },
+    {
+      "id": "e7056318b7d94732",
+      "title": "Karşıyaka Tır Şoförü İş İlanı - 26 Aralık 2026",
+      "url": "https://tr.indeed.com/q-t%C4%B1r-%C5%9Eof%C3%B6r%C3%BC-l-kar%C5%9F%C4%B1yaka-is-ilanlari.html",
+      "snippet": "Karşıyaka konumundaki 17 açık Tır Şoförü iş ilanı dünyanın en büyük iş sitesi Indeed.com adresinde.",
+      "source": "tr.indeed.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-31T02:40:52.647Z"
+    },
     {
       "id": "3e87355febbd5130",
       "title": "Tekkeköy Kamyon Şoförü İş İlanı - 30 Aralık 2026",
