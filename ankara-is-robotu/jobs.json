@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T22:36:32.735Z",
+  "updatedAt": "2026-12-31T23:25:13.494Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "d12fd4f2973acc3b",
+      "title": "iş ARIYORUM YETİŞTİRİLMEK ÜZERE TIR ŞOFÖRÜ ...",
+      "url": "https://www.facebook.com/groups/300101142773030/posts/1210779801705155",
+      "snippet": "iş ARIYORUM YETİŞTİRİLMEK ÜZERE TIR ŞOFÖRÜ MESUT ÇİFTÇİ Yaş: 40 İkamet: Ankara EHLİYET: B, D1, B,D1,C,CE c, C,CE CE SRC BELGELERİ: SRC & SRC SRC1&SRC3 3...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-31T23:25:11.552Z"
+    },
+    {
+      "id": "02b0fe31b5ce6d4e",
+      "title": "MURAT SAVAŞ Kamyon Şoförü ve Forklift Operatörü ...",
+      "url": "https://www.facebook.com/groups/1529257613953460/posts/4533834013495790",
+      "snippet": "MURAT SAVAŞ Kamyon Şoförü ve Forklift Operatörü Lazım Olursa Arayın Lütfen ញ 0552 133 97 06 9 Ankara Çubuk.",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Çubuk",
+      "salary": null,
+      "phone": "05521339706",
+      "foundAt": "2026-12-31T23:25:13.493Z"
+    },
     {
       "id": "be1d733d2e8bfd82",
       "title": "Türkiye İş Kurumu - Açık İş İlanları",
@@ -1777,30 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-21T19:32:50.154Z"
-    },
-    {
-      "id": "44112bac017933f0",
-      "title": "🚛 TIR ŞOFÖRÜ İŞ ARIYORUM",
-      "url": "https://www.facebook.com/groups/679407928838970/posts/29919336467752728",
-      "snippet": "TIR ŞOFÖRÜ İŞ ARIYORUM CE sınıfı ehliyetim ve gerekli evraklarım tamdır. Aksaray /Merkez 0530 899 90 64 Yurtiçi / uzun yol çalışabilirim Düzenli ...",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Saray",
-      "salary": null,
-      "phone": "05308999064",
-      "foundAt": "2026-12-21T19:19:07.032Z"
-    },
-    {
-      "id": "403592122276185e",
-      "title": "Betonel Prefabrik Tır / Dorse Şoförü İş İlanı - 26.11.2026",
-      "url": "https://www.kariyer.net/is-ilani/betonel-prefabrik-tir-dorse-soforu-4599532",
-      "snippet": "Kariyer.net'teki Betonel Prefabrik firmasına ait Tır / Dorse Şoförü iş ilanını hemen inceleyin ve başvurun!",
-      "source": "kariyer.net",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-21T19:19:07.636Z"
     }
   ]
 }
