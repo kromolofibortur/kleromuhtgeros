@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-31T06:50:04.523Z",
-  "count": 137,
+  "updatedAt": "2026-12-31T07:59:55.158Z",
+  "count": 138,
   "jobs": [
+    {
+      "id": "618994aabadcfef6",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/istihdam/AcikIsIlanAra.aspx?il=6&ilce=639",
+      "snippet": "Tır-Çekici Şoförü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 2 Açık Pozisyon, İl Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-31T07:59:53.704Z"
+    },
     {
       "id": "2897dbaf1ce2acf6",
       "title": "Türkiye İş Kurumu - Açık İş İlanları",
