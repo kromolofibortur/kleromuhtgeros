@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-31T18:34:08.912Z",
+  "updatedAt": "2026-12-31T19:35:04.569Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "cf854bad8254c592",
+      "title": "**İŞ İLANI: Kamyon, Personel Servis Şoförü ve Forklift ...",
+      "url": "https://www.facebook.com/groups/1259230032279273/posts/1682926526576286",
+      "snippet": "İŞ İLANI: Kamyon, Personel Servis Şoförü ve Forklift Operatörü Konum: ASO 2. Organize Sanayi Bölgesi, Ankara Sektör: Alüminyum ASO 2. OSB'de alüminyum ...",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-31T19:35:04.569Z"
+    },
     {
       "id": "98bc019a6d3e92ae",
       "title": "KEPÇE OPERATÖRLERİ İŞ İLANLARI",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": "05339112418",
       "foundAt": "2026-12-21T18:51:15.340Z"
-    },
-    {
-      "id": "92bd9528e3546146",
-      "title": "Tır Şoförü İş İlanları",
-      "url": "https://www.facebook.com/groups/3480801038801586/posts/4579962612218751",
-      "snippet": "Muhammed Kayabaşı ▻ Tır Şoförü İş İlanları. 2h · Public · ANKARA İÇİ SEVKİYAT İÇİN TIR ŞOFÖRÜ ARANIYOR! ABC SAC METAL A.Ş. bünyesinde, Ankara içi demir ...",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-21T18:51:16.590Z"
     }
   ]
 }
