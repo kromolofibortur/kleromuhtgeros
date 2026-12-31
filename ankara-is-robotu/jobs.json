@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-31T04:44:40.882Z",
-  "count": 133,
+  "updatedAt": "2026-12-31T05:43:43.689Z",
+  "count": 134,
   "jobs": [
+    {
+      "id": "1cb0733c47c40d48",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/istihdam/AcikIsIlanAra.aspx?il=9&ilce=435",
+      "snippet": "Bağlantıyı Kopyala. Döner Kepçeli Ekskavatör Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-31T05:43:39.200Z"
+    },
     {
       "id": "3e81cf6a3a062137",
       "title": "Forklift Operatörü Aranıyor Hergün Yeni iş ilanları",
