@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-31T16:38:54.666Z",
+  "updatedAt": "2026-12-31T17:37:13.569Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "bde0898bf1c558bb",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=16950",
+      "snippet": "Beko Loder (Kazıcı - Yükleyici) Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İlçe ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-31T17:37:09.996Z"
+    },
     {
       "id": "7e256b2f815a432a",
       "title": "Silivri Tır Şoförü İş İlanı - 28 Aralık 2026",
@@ -1788,18 +1800,6 @@
       "district": "Ankara Genel",
       "salary": null,
       "phone": null,
-      "foundAt": "2026-12-21T18:51:22.610Z"
-    },
-    {
-      "id": "74a45e15b0bdc8fa",
-      "title": "UĞUR ERBAŞI Şoför (SRC SRC Forklift Tavan Vinci ...",
-      "url": "https://www.facebook.com/groups/679407928838970/posts/30157756967244009",
-      "snippet": "Ankara da ikamet eden tecrübeli açık tır şoförü aranıyor detaylı bilgi için lütfen arayınız 0501 143 75 06. Eda Özçelik and 2 others. 3 reactions ·. 4 comments.",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05011437506",
       "foundAt": "2026-12-21T18:51:22.610Z"
     }
   ]
