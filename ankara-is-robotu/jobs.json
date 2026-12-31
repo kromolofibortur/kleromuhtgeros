@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-31T02:40:55.144Z",
-  "count": 131,
+  "updatedAt": "2026-12-31T03:41:27.054Z",
+  "count": 132,
   "jobs": [
+    {
+      "id": "d52c51b8bd52c439",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/istihdam/AcikIsIlanAra.aspx?il=81",
+      "snippet": "ANKARA, ANTALYA, ARDAHAN, ARTVİN, AYDIN, BALIKESİR, BARTIN, BATMAN, BAYBURT ... LinkedIn; Facebook; X; Bağlantıyı Kopyala. Ekskavatör(Kazıma ve Yükleme) Operatörü.",
+      "source": "esube.iskur.gov.tr",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-31T03:41:21.843Z"
+    },
     {
       "id": "3e41324889e4bfa7",
       "title": "Ankara'da ikamet eden tecrübeli evrakları tam şehirler ...",
