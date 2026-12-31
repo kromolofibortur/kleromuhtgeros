@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T20:28:41.833Z",
+  "updatedAt": "2026-12-31T21:10:03.658Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "acc11c2fc37c00ed",
+      "title": "SSelamün aleyküm Ankara içi tır damperli iş ariyorumm ...",
+      "url": "https://www.facebook.com/groups/817270775043375/posts/28126599907017093",
+      "snippet": "İş arıyorum Selamın aleyküm c ehliyetim var src piskoteknik var Ankara içi veya şehirler arası kamyon şöförü ihtiyacı olan arayabilirmi 05363868017 ... Şanlıurfa ...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "05363868017",
+      "foundAt": "2026-12-31T21:10:03.657Z"
+    },
+    {
+      "id": "378c69ebeb1c3efb",
+      "title": "Diyarbakır ve çevre illerde çalışılır.",
+      "url": "https://www.facebook.com/groups/817270775043375/posts/28249243108086105",
+      "snippet": "İş arıyorum Selamın aleyküm c ehliyetim var src piskoteknik var Ankara içi veya şehirler arası kamyon şöförü ihtiyacı olan arayabilirmi 05363868017.",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "05363868017",
+      "foundAt": "2026-12-31T21:10:03.658Z"
+    },
     {
       "id": "cf854bad8254c592",
       "title": "**İŞ İLANI: Kamyon, Personel Servis Şoförü ve Forklift ...",
@@ -1777,30 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-21T18:51:11.297Z"
-    },
-    {
-      "id": "be1d733d2e8bfd82",
-      "title": "Türkiye İş Kurumu - Açık İş İlanları",
-      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=2807",
-      "snippet": "Ekskavatör(Kazıma ve Yükleme) Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 15 Açık Pozisyon, Ülke ...",
-      "source": "esube.iskur.gov.tr",
-      "category": "ekskavator",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "03122163000",
-      "foundAt": "2026-12-21T18:51:15.340Z"
-    },
-    {
-      "id": "760321ca96a711e2",
-      "title": "Ankara ve çevresinde İki beko loder operatörü boştayız alt ...",
-      "url": "https://www.facebook.com/groups/770460209656009/posts/29580121471596499",
-      "snippet": "Ankara ve çevresinde İki beko loder operatörü boştayız alt yapı üst yapı farketmez 05339112418 bu numaradan ulaşabilirsiniz ; Kasim Karakaya ▻ OPARATÖR İŞ ...",
-      "source": "facebook.com",
-      "category": "loder",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05339112418",
-      "foundAt": "2026-12-21T18:51:15.340Z"
     }
   ]
 }
