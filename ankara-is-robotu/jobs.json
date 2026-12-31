@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-31T05:43:43.689Z",
-  "count": 134,
+  "updatedAt": "2026-12-31T06:50:04.523Z",
+  "count": 137,
   "jobs": [
+    {
+      "id": "2897dbaf1ce2acf6",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=13879&il=34",
+      "snippet": "Kamyon Şoförü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma Yeri ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2026-12-31T06:50:02.875Z"
+    },
+    {
+      "id": "de5e39b29c7208b9",
+      "title": "Damperli kamyon ve Mikser şöförleri İş ilanları",
+      "url": "https://www.facebook.com/groups/252947642702378/posts/1643110120352783",
+      "snippet": "2w · Public · YALOVADA ÇALIŞACAK DAMPERLİ TIR ŞOFORLERİ LAZIM HAFRİYAT TECRÜBESİ HAFRİYAT ... Sakarya da Hızlı Tren Projesinde çalışacak •KAMYON ŞÖFÖRÜ •MİKSER ...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-31T06:50:03.842Z"
+    },
+    {
+      "id": "2e79b01eecdd0016",
+      "title": "Esenyurt Şoför İş İlanları",
+      "url": "https://www.elemanuzmani.com/esenyurt-sofor-is-ilanlari",
+      "snippet": "Ankara ... Şehir İçi Kamyon Şoförü,gece Çalışacak Emekli Şoför Hadımköy Esenyurt Bölgesinde İkamet Eden Şehir İçi Çalışacak Kamyon Şoförü Alınacaktır.",
+      "source": "elemanuzmani.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2026-12-31T06:50:03.941Z"
+    },
     {
       "id": "1cb0733c47c40d48",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
