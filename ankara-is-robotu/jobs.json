@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T21:07:00.243Z",
+  "updatedAt": "2027-01-01T21:59:17.857Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "f7a3334f69cd56f4",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=2965&il=33",
+      "snippet": "İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Kısmi Zamanlı 1 Açık Pozisyon, İlçe Geneli Başvuru",
+      "source": "esube.iskur.gov.tr",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-01T21:59:14.027Z"
+    },
     {
       "id": "a7fd9cac4e4db0dd",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": "05421468108",
       "foundAt": "2026-12-24T04:43:10.495Z"
-    },
-    {
-      "id": "90479d5188e76ac2",
-      "title": "DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI",
-      "url": "https://www.facebook.com/groups/817270775043375/posts/28635612812782464",
-      "snippet": "KRK İnşaat Hafriyat ▻ DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI. 13w · Public · Ankara şantiyemize hafriyat kamyon şoförü alınacaktır kalıcak yer mevcut 0532 679 ...",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-24T03:40:09.521Z"
     }
   ]
 }
