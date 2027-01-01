@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T04:49:26.916Z",
+  "updatedAt": "2027-01-01T05:48:43.557Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "0e9421fac5ed3357",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=4226&il=33",
+      "snippet": "Şoför-Yük Taşıma. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 2 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-01T05:48:42.650Z"
+    },
     {
       "id": "8869c2d165d48768",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
@@ -1788,18 +1800,6 @@
       "district": "Ankara Genel",
       "salary": null,
       "phone": null,
-      "foundAt": "2026-12-21T22:04:20.269Z"
-    },
-    {
-      "id": "f93f259676122bc3",
-      "title": "Ekskavatör operatörü ve tır şoförüyüm hangisi lazımsa ...",
-      "url": "https://www.facebook.com/groups/1215878638523870/posts/29983921007959583",
-      "snippet": "Ekskavatör operatörü ve tır şoförüyüm hangisi lazımsa boştayım sağlam yer arıyorum 05526539972. ... (Operatörlü / Operatörsüz) OSTİM / Ankara 0544 727 80 33.",
-      "source": "facebook.com",
-      "category": "ekskavator",
-      "district": "Ostim",
-      "salary": null,
-      "phone": "05526539972",
       "foundAt": "2026-12-21T22:04:20.269Z"
     }
   ]
