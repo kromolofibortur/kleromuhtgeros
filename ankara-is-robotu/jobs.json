@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T22:32:02.666Z",
+  "updatedAt": "2027-01-01T23:23:46.710Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "6f2284da4de64bb9",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/istihdam/AcikIsIlanAra.aspx?il=1&ilce=4",
+      "snippet": "Döner Kepçeli Ekskavatör Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 2 Açık Pozisyon, İlçe Geneli ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-01T23:23:41.633Z"
+    },
     {
       "id": "90479d5188e76ac2",
       "title": "DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": "05011437506",
       "foundAt": "2026-12-24T04:43:06.132Z"
-    },
-    {
-      "id": "a344ef0aa0e1ee1c",
-      "title": "ŞÖFÖR İLANI ANKARA İSTANBUL ARASI ÇALIŞACAK... ...",
-      "url": "https://www.facebook.com/groups/634377470821403/posts/2276457029946764",
-      "snippet": "ŞÖFÖR İLANI ANKARA İSTANBUL ARASI ÇALIŞACAK... 13.60 TIR TECRÜBESİ OLAN. ANKARADA OTURACAK İLETİŞİM : 0536 786 78 18 ; Cihat Cihan ▻ ANKARA ŞOFÖR VE İŞ İLANLARI.",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05367867818",
-      "foundAt": "2026-12-24T04:43:10.495Z"
     }
   ]
 }
