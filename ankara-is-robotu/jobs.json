@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T05:48:43.557Z",
+  "updatedAt": "2027-01-01T06:52:32.162Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "898ebc33f4e2ca00",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=4226&il=59",
+      "snippet": "Şoför-Yük Taşıma. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-01T06:52:30.902Z"
+    },
     {
       "id": "0e9421fac5ed3357",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": "05399804653",
       "foundAt": "2026-12-21T23:57:45.271Z"
-    },
-    {
-      "id": "bb11843eaa72f0fb",
-      "title": "Loder operatörüyüm Ankara içi iş arıyorum",
-      "url": "https://www.facebook.com/groups/1648356688802880/posts/4019130228392169",
-      "snippet": "Cemal Erdin ▻ KEPÇE OPERATÖRLERİ İŞ İLANLARI. 12w · Public · Ankara TOKİ'de çalışacak ekskavatör operatörü aranıyor çalışmak isteyen arkadaşlar bu numar ...",
-      "source": "facebook.com",
-      "category": "ekskavator",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-21T22:04:20.269Z"
     }
   ]
 }
