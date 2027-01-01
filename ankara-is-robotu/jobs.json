@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T13:27:12.721Z",
+  "updatedAt": "2027-01-01T14:18:54.946Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "0dc38c7b2b0c45bd",
+      "title": "iş ARIYORUM YETİŞTİRİLMEK ÜZERE TIR ŞOFÖRÜ ...",
+      "url": "https://www.facebook.com/groups/679407928838970/posts/30466094499743586",
+      "snippet": "iş ARIYORUM YETİŞTİRİLMEK ÜZERE TIR ŞOFÖRÜ MESUT ÇİFTÇİ Yaş: 40 İkamet: Ankara EHLİYET: B, D1, B,D1,C,CE c, C,CE CE SRC BELGELERİ: SRC & SRC SRC1&SRC3 3...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-01T14:18:53.185Z"
+    },
     {
       "id": "fa4f27595186d188",
       "title": "Ankara içi yevmiye+aylık operatöre ihtiyacı olan ulaşabilir ...",
@@ -1788,18 +1800,6 @@
       "district": "Ankara Genel",
       "salary": null,
       "phone": null,
-      "foundAt": "2026-12-23T12:40:21.981Z"
-    },
-    {
-      "id": "6e466bb4e7d5c9b7",
-      "title": "DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI | Facebook",
-      "url": "https://www.facebook.com/groups/817270775043375",
-      "snippet": "Kamyon • Kamyonet • Ağır Vasıta Şoförü Telefon: 0539 893 11 43 Iș arama yeri: Ankara KİŞİSEL PROFİL 5-10 yıllık şoförlük tecrübesine sahip; kamyon, kamyonet, kargo dağıtımı ve hafriyat taşımacılığı alanlarında çalışmış. Ankara'da şehir içi ve şehirler arası şoförlük pozisyonlarında çalışmaya hazır.",
-      "source": "facebook.com",
-      "category": "kamyon",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05398931143",
       "foundAt": "2026-12-23T12:40:21.981Z"
     }
   ]
