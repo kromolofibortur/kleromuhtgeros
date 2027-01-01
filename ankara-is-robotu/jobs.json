@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T12:01:59.386Z",
+  "updatedAt": "2027-01-01T13:27:12.721Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "fa4f27595186d188",
+      "title": "Ankara içi yevmiye+aylık operatöre ihtiyacı olan ulaşabilir ...",
+      "url": "https://www.facebook.com/groups/1648356688802880/posts/4068362406802284",
+      "snippet": "Ankara içi yevmiye+aylık operatöre ihtiyacı olan ulaşabilir 05366824625 ; Murat Uslu ▻ KEPÇE OPERATÖRLERİ İŞ İLANLARI. 4m · Public · 0 reactions ; Emre Aslan ▻ ...",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "05366824625",
+      "foundAt": "2027-01-01T13:27:12.721Z"
+    },
     {
       "id": "c510270fedcc851c",
       "title": "Ankara Tesviye Operatörü İş İlanı - 30 Aralık 2026",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": "05398931143",
       "foundAt": "2026-12-23T12:40:21.981Z"
-    },
-    {
-      "id": "04e74a6a055fedb4",
-      "title": "Şoför / TIR ŞOFÖRÜ sahibinden.comda - 1355972863",
-      "url": "https://www.sahibinden.com/ilan/is-ilanlari-lojistik-tasima-sofor-tir-soforu-1355972863/detay",
-      "snippet": "TIR ŞOFÖRÜ ; İlan Tarihi: 10 Aralık 2026 ; İlan No: 1355972863 ; İl / İlçe: Ankara / Yenimahalle ; İş Alanı: Lojistik & Taşıma ; Pozisyon: Şoför.",
-      "source": "sahibinden.com",
-      "category": "tir",
-      "district": "Yenimahalle",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-23T05:39:23.331Z"
     }
   ]
 }
