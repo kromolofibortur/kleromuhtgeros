@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2027-01-01T10:14:54.258Z",
+  "updatedAt": "2027-01-01T11:10:25.878Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "2dfe33b7285ba388",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=2965&il=1",
+      "snippet": "İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İlçe Geneli Başvuru",
+      "source": "esube.iskur.gov.tr",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-01T11:10:20.894Z"
+    },
+    {
+      "id": "e69b8ff384712123",
+      "title": "GREYDER OPERATÖRÜ İŞ İLANLARI",
+      "url": "https://www.facebook.com/groups/483205461735718/posts/29607184272244450",
+      "snippet": "It opens with exterior close-ups of the front blade, hydraulic arms marked '140', large treaded tires with yellow rims, and the black cab against a backdrop of ...",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-01T11:10:20.895Z"
+    },
+    {
+      "id": "be530992acb2091e",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=2176",
+      "snippet": "Beton Santral Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 6 Açık Pozisyon, İlçe Geneli Başvuru",
+      "source": "esube.iskur.gov.tr",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-01T11:10:23.406Z"
+    },
     {
       "id": "d757d428c31197d8",
       "title": "Ankara TOKİ'de çalışacak ekskavatör operatörü aranıyor ...",
@@ -1765,42 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-23T01:52:05.801Z"
-    },
-    {
-      "id": "2d02caeb74addd00",
-      "title": "Ankara mamak bölgesinde kamyon şöförü iş arıyorum D ...",
-      "url": "https://www.facebook.com/groups/679407928838970/posts/29965470043139370",
-      "snippet": "Ankara mamak bölgesinde kamyon şöförü iş arıyorum D sınıfı ehliyetim bütün evraklarım tam hafriyat Taş ocağı asfalt mıcır hepsinde deneyimim var mesaisi bol iş ...",
-      "source": "facebook.com",
-      "category": "kamyon",
-      "district": "Mamak",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-22T23:30:30.484Z"
-    },
-    {
-      "id": "3a4e628f51c5ec73",
-      "title": "Ankara Tır Şoförü İş İlanları",
-      "url": "https://www.isbul.net/is-ilanlari/ankara/tir-soforu",
-      "snippet": "Ankara Tır Şoförü iş ilanlarını ilçe ve çalışma şekline göre inceleyin. Ankara'da Tır Şoförü olarak iş arıyorsanız isbul.net'te hemen başvurabilirsiniz.",
-      "source": "isbul.net",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-22T21:25:59.975Z"
-    },
-    {
-      "id": "32425f59b28e7b1b",
-      "title": "DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI",
-      "url": "https://www.facebook.com/groups/817270775043375/posts/28581798398163906",
-      "snippet": "KRK İnşaat Hafriyat ▻ DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI. 13w · Public · Ankara şantiyemize hafriyat kamyon şoförü alınacaktır kalıcak yer mevcut 0532 679 ...",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-22T16:38:46.768Z"
     }
   ]
 }
