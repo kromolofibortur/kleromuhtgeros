@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T18:35:20.994Z",
+  "updatedAt": "2027-01-01T19:35:54.658Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "04e74a6a055fedb4",
+      "title": "Şoför / TIR ŞOFÖRÜ sahibinden.comda - 1355972863",
+      "url": "https://www.sahibinden.com/ilan/is-ilanlari-lojistik-tasima-sofor-tir-soforu-1355972863/detay",
+      "snippet": "TIR ŞOFÖRÜ ; İlan Tarihi: 10 Aralık 2026 ; İlan No: 1355972863 ; İl / İlçe: Ankara / Yenimahalle ; İş Alanı: Lojistik & Taşıma ; Pozisyon: Şoför.",
+      "source": "sahibinden.com",
+      "category": "tir",
+      "district": "Yenimahalle",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-01T19:35:53.214Z"
+    },
     {
       "id": "91b7f822418237cd",
       "title": "İzmir Kamyon Soforu İş İlanı - 1 Ocak 2027",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": "05357286645",
       "foundAt": "2026-12-23T23:03:19.944Z"
-    },
-    {
-      "id": "21228b76f9b859f8",
-      "title": "Kamyon • Kamyonet • Ağır Vasıta Şoförü - Ankara",
-      "url": "https://www.facebook.com/groups/679407928838970/posts/30222238287462543",
-      "snippet": "Kamyon • Kamyonet • Ağır Vasıta Şoförü Telefon: 0539 893 11 43 Iș arama yeri: Ankara KİŞİSEL PROFİL 5-10 yıllık şoförlük tecrübesine sahip; kamyon,...",
-      "source": "facebook.com",
-      "category": "kamyon",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05398931143",
-      "foundAt": "2026-12-23T13:49:49.051Z"
     }
   ]
 }
