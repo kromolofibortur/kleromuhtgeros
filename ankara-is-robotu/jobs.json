@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T00:43:05.064Z",
+  "updatedAt": "2027-01-01T01:56:13.454Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "d251b136a74d0bd0",
+      "title": "34235 Esenler Forklift Operatörü İş İlanı - 31 Aralık 2026",
+      "url": "https://tr.indeed.com/q-forklift-operat%C3%B6r%C3%BC-l-34235-esenler-is-ilanlari.html",
+      "snippet": "Altyapı ve dere ıslahı alanında faaliyet gösteren firmamızın İstanbul Avrupa Yakası'ndaki şantiyelerinde görevlendirilmek üzere Ekskavatör Operatörü arayışımız ...",
+      "source": "tr.indeed.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-01T01:56:07.814Z"
+    },
     {
       "id": "d50e73b0a12b7af1",
       "title": "Damperli kamyon ve Mikser şöförleri İş ilanları",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-21T21:07:52.916Z"
-    },
-    {
-      "id": "1119c7bdcb846b06",
-      "title": "Selam hayırlı işler dilerim Ankara da iş arıyorum ekskavatör ...",
-      "url": "https://www.facebook.com/groups/1648356688802880/posts/4084445548527303",
-      "snippet": "Selam hayırlı işler dilerim Ankara da iş arıyorum ekskavatör operatörüyüm belgelerim tam acil iş arıyorum 05308794996 ; Mehmet Inal ▻ KEPÇE OPERATÖRLERİ İŞ ...",
-      "source": "facebook.com",
-      "category": "ekskavator",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05308794996",
-      "foundAt": "2026-12-21T20:04:41.010Z"
     }
   ]
 }
