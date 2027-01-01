@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T02:44:45.669Z",
+  "updatedAt": "2027-01-01T03:45:25.192Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "8869c2d165d48768",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=4226&il=54",
+      "snippet": "Şoför-Yük Taşıma. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 2 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-01T03:45:24.500Z"
+    },
     {
       "id": "d53f2497b3c800f8",
       "title": "Ankara Şoför İş İlanı - 30 Aralık 2026",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": "05526539972",
       "foundAt": "2026-12-21T22:04:20.269Z"
-    },
-    {
-      "id": "6aeaa6385e815926",
-      "title": "Tır Şoförü İş İlanları",
-      "url": "https://www.facebook.com/groups/3480801038801586/posts/4588677754680570",
-      "snippet": "ElegantRhino696 ▻ Tır Şoförü İş İlanları ... SELAMIN ALEKUM İŞ ARIYORUM 17 YILDIR TIR ŞOFÖRÜYÜM 1360 ACIK TENTELI FARK ETMEZ ANKARA KEÇİÖREN YAŞIYORUM 0530 741 ...",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Keçiören",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-21T21:07:48.904Z"
     }
   ]
 }
