@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T21:59:17.857Z",
+  "updatedAt": "2027-01-01T22:32:02.666Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "90479d5188e76ac2",
+      "title": "DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI",
+      "url": "https://www.facebook.com/groups/817270775043375/posts/28635612812782464",
+      "snippet": "KRK İnşaat Hafriyat ▻ DAMPERLİ KAMYON ŞOFÖRLERİ İŞ İLANLARI. 13w · Public · Ankara şantiyemize hafriyat kamyon şoförü alınacaktır kalıcak yer mevcut 0532 679 ...",
+      "source": "facebook.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-01T22:32:01.911Z"
+    },
     {
       "id": "f7a3334f69cd56f4",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
@@ -1788,18 +1800,6 @@
       "district": "Ankara Genel",
       "salary": null,
       "phone": "05367867818",
-      "foundAt": "2026-12-24T04:43:10.495Z"
-    },
-    {
-      "id": "40afafcbfd7be846",
-      "title": "Elmadağ Hasanoğlan İş ve İşçi Bulma (Alım-Satim ve ...",
-      "url": "https://www.facebook.com/groups/140444066656661/?locale=tr_TR",
-      "snippet": "Selamün aleyküm kepçe operatörüyüm ankarada veya gurbete cıkılır iş arıyorum loder hidromek jcb farketmez yeymiyelide gidlir 05421468108. 0 reactions.",
-      "source": "facebook.com",
-      "category": "loder",
-      "district": "Elmadağ",
-      "salary": null,
-      "phone": "05421468108",
       "foundAt": "2026-12-24T04:43:10.495Z"
     }
   ]
