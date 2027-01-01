@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2027-01-01T11:10:25.878Z",
+  "updatedAt": "2027-01-01T12:01:59.386Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "c510270fedcc851c",
+      "title": "Ankara Tesviye Operatörü İş İlanı - 30 Aralık 2026",
+      "url": "https://tr.indeed.com/q-tesviye-operat%C3%B6r%C3%BC-l-ankara-is-ilanlari.html",
+      "snippet": "Genel Nitelikler En az meslek lisesi mezunu ( Metal işleri vb. ) Vardiyalı çalışabilecek, En az 3 yıl deneyimli, Havalı el aletlerini kullanabilen, ...",
+      "source": "tr.indeed.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-01T12:01:54.794Z"
+    },
+    {
+      "id": "2d02caeb74addd00",
+      "title": "Ankara mamak bölgesinde kamyon şöförü iş arıyorum D ...",
+      "url": "https://www.facebook.com/groups/679407928838970/posts/29965470043139370",
+      "snippet": "Ankara mamak bölgesinde kamyon şöförü iş arıyorum D sınıfı ehliyetim bütün evraklarım tam hafriyat Taş ocağı asfalt mıcır hepsinde deneyimim var mesaisi bol iş ...",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Mamak",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-01T12:01:58.513Z"
+    },
     {
       "id": "2dfe33b7285ba388",
       "title": "Türkiye İş Kurumu - Açık İş İlanları",
@@ -1777,30 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-23T05:39:23.331Z"
-    },
-    {
-      "id": "fa4f27595186d188",
-      "title": "Ankara içi yevmiye+aylık operatöre ihtiyacı olan ulaşabilir ...",
-      "url": "https://www.facebook.com/groups/1648356688802880/posts/4068362406802284",
-      "snippet": "Ankara içi yevmiye+aylık operatöre ihtiyacı olan ulaşabilir 05366824625 ; Murat Uslu ▻ KEPÇE OPERATÖRLERİ İŞ İLANLARI. 4m · Public · 0 reactions ; Emre Aslan ▻ ...",
-      "source": "facebook.com",
-      "category": "ekskavator",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05366824625",
-      "foundAt": "2026-12-23T01:52:05.800Z"
-    },
-    {
-      "id": "52f965cfd4524f97",
-      "title": "обадете се",
-      "url": "https://www.facebook.com/groups/1648356688802880/posts/4092905974347927",
-      "snippet": "Ankara TOKİ'de çalışacak ekskavatör operatörü aranıyor çalışmak isteyen arkadaşlar bu numar ulaşabilir çevre düzenlemesi yapıyoruz işi anlayan bilen 8 6 ...",
-      "source": "facebook.com",
-      "category": "ekskavator",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-23T01:52:05.801Z"
     }
   ]
 }
