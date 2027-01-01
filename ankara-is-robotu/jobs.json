@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2027-01-01T20:27:41.721Z",
+  "updatedAt": "2027-01-01T21:07:00.243Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "a7fd9cac4e4db0dd",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/istihdam/AcikIsIlanAra.aspx?il=54&ilce=288",
+      "snippet": "Beko Loder (Kazıcı - Yükleyici) Operatörü. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İlçe ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "loder",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-01T21:06:56.919Z"
+    },
+    {
+      "id": "b366062c27d4a6e9",
+      "title": "Kamyon, Personel Servis Şoförü ve Forklift Operatörü** ** ...",
+      "url": "https://www.facebook.com/groups/2247597245620182/posts/3020556468324252",
+      "snippet": "İŞ İLANI: Kamyon, Personel Servis Şoförü ve Forklift Operatörü Konum: ASO 2. Organize Sanayi Bölgesi, Ankara Sektör: Alüminyum ASO 2. OSB'de alüminyum ...",
+      "source": "facebook.com",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-01T21:07:00.243Z"
+    },
     {
       "id": "04e74a6a055fedb4",
       "title": "Şoför / TIR ŞOFÖRÜ sahibinden.comda - 1355972863",
@@ -1777,30 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-24T03:40:09.521Z"
-    },
-    {
-      "id": "87da5163d93d5f7f",
-      "title": "Loader oparatör yim iş arıyorum. Tel05373516266",
-      "url": "https://www.facebook.com/groups/1401722667083815/posts/2226828661239874",
-      "snippet": "Arda Yogurtçu ▻ loder operatörü iş ilanları. 1y · Public · Loder belgesi olan ... Ankara Limak betona Loder operatörü gerekli makina sıfır Volvo ...",
-      "source": "facebook.com",
-      "category": "loder",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05373516266",
-      "foundAt": "2026-12-24T01:52:29.605Z"
-    },
-    {
-      "id": "222c2ff78cee7a20",
-      "title": "Tırcı Murat şoförüm iş ariyorum İstanbul 0534, 0534,680,15 ...",
-      "url": "https://www.facebook.com/groups/679407928838970/posts/30023698493983191",
-      "snippet": "Ankara İstanbul arası calisacak kapali tir şoförü alinacak Piyasa çalışmış isi bilen 05357286645 ... 1 comment. Eren İnce ▻ ANKARA ŞOFÖR İŞ ILANLARI PLATFORMU.",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05357286645",
-      "foundAt": "2026-12-23T23:03:19.944Z"
     }
   ]
 }
