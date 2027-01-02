@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T23:57:03.907Z",
+  "updatedAt": "2027-01-02T00:39:16.938Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "aba398214a431383",
+      "title": "İş makinesi operatörlüğü alanında çalışmak üzere iş ...",
+      "url": "https://www.facebook.com/groups/1025907245152516/posts/1808865936856639",
+      "snippet": "İş makinesi operatörlüğü alanında çalışmak üzere iş arıyorum. KULLANDIĞIM İŞ MAKİNELERİ: • Loder (Lastikli Yükleyici) • Ekskavatör • Silindir • Manitou ...",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-02T00:39:13.440Z"
+    },
     {
       "id": "6f2284da4de64bb9",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-24T09:40:51.618Z"
-    },
-    {
-      "id": "68862cb0be587fba",
-      "title": "Ankara da ikamet eden tecrübeli açık tır şoförü aranıyor ...",
-      "url": "https://www.facebook.com/groups/1038054604665916/posts/1733291201808916",
-      "snippet": "Ankara da ikamet eden tecrübeli açık tır şoförü aranıyor detaylı bilgi için lütfen arayınız 0501 143 75 06 ; Anonymous participant ▻ TIR ŞOFÖR İŞ İLANLARI. 29m ...",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": "05011437506",
-      "foundAt": "2026-12-24T04:43:06.132Z"
     }
   ]
 }
