@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2027-01-02T09:27:56.131Z",
+  "updatedAt": "2027-01-02T10:05:03.408Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "2abf469aa713a174",
+      "title": "Ankara da asfalt işlerimizde bizimle birlikte çalışacak ...",
+      "url": "https://www.facebook.com/groups/httpswww.facebook.comoperatorisilanlari/posts/1050333094069319",
+      "snippet": "Ankara da asfalt işlerimizde bizimle birlikte çalışacak, kepçe operatörü arayışımız mevcuttur. Ücret ve tüm detaylar için aşağıdaki numaradan bize...",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-02T10:04:58.833Z"
+    },
+    {
+      "id": "c2d58a88a97f44fe",
+      "title": "Hadımköy Şoför İş İlanları",
+      "url": "https://www.elemanuzmani.com/hadimkoy-sofor-is-ilanlari",
+      "snippet": "Ankara ... Şti. Şehir İçi Kamyon Şoförü,gece Çalışacak Emekli Şoför Hadımköy Esenyurt Bölgesinde İkamet Eden Şehir İçi Çalışacak Kamyon Şoförü Alınacaktır.",
+      "source": "elemanuzmani.com",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-02T10:05:02.741Z"
+    },
     {
       "id": "431851ad1d05bb84",
       "title": "Forklift Operatörü Aranıyor Hergün Yeni iş ilanları",
@@ -1777,30 +1801,6 @@
       "salary": null,
       "phone": "05066934881",
       "foundAt": "2026-12-25T06:48:55.344Z"
-    },
-    {
-      "id": "9102e067bfa0acc1",
-      "title": "ANKARA ŞOFÖR İŞ ILANLARI PLATFORMU",
-      "url": "https://www.facebook.com/groups/679407928838970/posts/30129225993430440",
-      "snippet": "Emrah Yildirim ▻ ANKARA ŞOFÖR İŞ ILANLARI PLATFORMU. 5h · Public · İkamet ankara sincan tır şöförüyüm şehir içi uzun yol farketmez iş arıyorum 0537 210 79 42.",
-      "source": "facebook.com",
-      "category": "tir",
-      "district": "Sincan",
-      "salary": null,
-      "phone": "05372107942",
-      "foundAt": "2026-12-25T03:40:27.546Z"
-    },
-    {
-      "id": "6aa4d7222fe35db1",
-      "title": "Kamyon, Personel Servis Şoförü ve Forklift Operatörü* ...",
-      "url": "https://www.facebook.com/groups/646871222092517/posts/29804731772546408",
-      "snippet": "İŞ İLANI: Kamyon, Personel Servis Şoförü ve Forklift Operatörü Konum: ASO 2. Organize Sanayi Bölgesi, Ankara Sektör: Alüminyum ASO 2. OSB'de alüminyum ...",
-      "source": "facebook.com",
-      "category": "kamyon",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-25T02:40:45.597Z"
     }
   ]
 }
