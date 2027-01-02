@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-02T08:33:16.802Z",
+  "updatedAt": "2027-01-02T09:27:56.131Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "431851ad1d05bb84",
+      "title": "Forklift Operatörü Aranıyor Hergün Yeni iş ilanları",
+      "url": "https://www.facebook.com/groups/461166434403722/posts/2608617066325304",
+      "snippet": "Forklift Operatörü Aranıyor Hergün Yeni iş ilanları. ... YGS Forklift ve Mini Ekskavatör \"Güçlü Türkiye'nin Güçlü Markası\" ▻ FORKLİFT OPERATÖRÜ ANKARA İŞ ...",
+      "source": "facebook.com",
+      "category": "ekskavator",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-02T09:27:51.922Z"
+    },
     {
       "id": "d2309983d985936b",
       "title": "Tır Şoförü MUEN İNŞAAT VE ENERJİ ÜRETİM ANONİM ...",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-25T02:40:45.597Z"
-    },
-    {
-      "id": "2abf469aa713a174",
-      "title": "Ankara da asfalt işlerimizde bizimle birlikte çalışacak ...",
-      "url": "https://www.facebook.com/groups/httpswww.facebook.comoperatorisilanlari/posts/1050333094069319",
-      "snippet": "Ankara da asfalt işlerimizde bizimle birlikte çalışacak, kepçe operatörü arayışımız mevcuttur. Ücret ve tüm detaylar için aşağıdaki numaradan bize...",
-      "source": "facebook.com",
-      "category": "ekskavator",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-24T23:06:21.247Z"
     }
   ]
 }
