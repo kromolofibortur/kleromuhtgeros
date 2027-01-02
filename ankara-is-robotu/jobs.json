@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-02T06:33:14.192Z",
+  "updatedAt": "2027-01-02T07:42:43.300Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "5c06c662fa8261c6",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=22893&il=27",
+      "snippet": "İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İl Geneli Başvuru (Çalışma Yeri: ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-02T07:42:41.778Z"
+    },
     {
       "id": "1f76fb4ee86e4509",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-24T16:36:55.048Z"
-    },
-    {
-      "id": "d2309983d985936b",
-      "title": "Tır Şoförü MUEN İNŞAAT VE ENERJİ ÜRETİM ANONİM ...",
-      "url": "https://www.kariyer.net/is-ilani/muen-insaat-ve-enerji-uretim-anonim-sirketi-tir-soforu-4620332",
-      "snippet": "En az ilköğretim mezunu, · Uzun yol TIR şoförlüğünde deneyimli, şehirlerarası ve/veya uluslararası kara yolu taşımacılığına hâkim, · CE sınıfı sürücü belgesine ...",
-      "source": "kariyer.net",
-      "category": "tir",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-24T14:39:41.337Z"
     }
   ]
 }
