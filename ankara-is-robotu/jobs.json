@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2027-01-02T07:42:43.300Z",
+  "updatedAt": "2027-01-02T08:33:16.802Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "d2309983d985936b",
+      "title": "Tır Şoförü MUEN İNŞAAT VE ENERJİ ÜRETİM ANONİM ...",
+      "url": "https://www.kariyer.net/is-ilani/muen-insaat-ve-enerji-uretim-anonim-sirketi-tir-soforu-4620332",
+      "snippet": "İş İlanı Hakkında · En az ilköğretim mezunu, · Uzun yol TIR şoförlüğünde deneyimli, şehirlerarası ve/veya uluslararası kara yolu taşımacılığına hâkim, · CE sınıfı ...",
+      "source": "kariyer.net",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": null,
+      "foundAt": "2027-01-02T08:33:13.544Z"
+    },
+    {
+      "id": "39ddc997224e3b5d",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=4226&il=43",
+      "snippet": "Şoför-Yük Taşıma. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 3 Açık Pozisyon, İlçe Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "kamyon",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-02T08:33:15.428Z"
+    },
     {
       "id": "5c06c662fa8261c6",
       "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
@@ -1777,30 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-24T23:06:21.247Z"
-    },
-    {
-      "id": "93d73b0e7cb59eb7",
-      "title": "Ekibimize Katılacak Şoför Arkadaşlar Arıyoruz!",
-      "url": "https://www.facebook.com/groups/1648356688802880/posts/4108080176163840",
-      "snippet": "Ekibimize Katılacak Şoför Arkadaşlar Arıyoruz! Ankara da asfalt işlerimizde bizimle birlikte çalışacak, kepçe operatörü arayışımız mevcuttur.",
-      "source": "facebook.com",
-      "category": "ekskavator",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-24T20:04:03.861Z"
-    },
-    {
-      "id": "b717607d25e97793",
-      "title": "C ehliyet evraklar tam kamyon şoförlük işi arıyorum ...",
-      "url": "https://www.facebook.com/groups/646871222092517/posts/29760681596951426",
-      "snippet": "İŞ İLANI: Kamyon, Personel Servis Şoförü ve Forklift Operatörü Konum: ASO 2. Organize Sanayi Bölgesi, Ankara Sektör: Alüminyum ASO 2. OSB'de alüminyum ...",
-      "source": "facebook.com",
-      "category": "kamyon",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-24T16:36:55.048Z"
     }
   ]
 }
