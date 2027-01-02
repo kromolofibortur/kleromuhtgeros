@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-02T03:36:41.570Z",
+  "updatedAt": "2027-01-02T04:37:18.586Z",
   "count": 150,
   "jobs": [
+    {
+      "id": "1f76fb4ee86e4509",
+      "title": "Türkiye İş Kurumu - Açık İş İlanları - E-ŞUBE",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=4226&il=20",
+      "snippet": "Şoför-Yük Taşıma. İşyeri adını görmek için Sisteme Üye Girişi yapmanız gerekmektedir. Özel / Daimi / Tam Zamanlı 1 Açık Pozisyon, İl Geneli Başvuru (Çalışma ...",
+      "source": "esube.iskur.gov.tr",
+      "category": "tir",
+      "district": "Ankara Genel",
+      "salary": null,
+      "phone": "03122163000",
+      "foundAt": "2027-01-02T04:37:16.040Z"
+    },
     {
       "id": "aba398214a431383",
       "title": "İş makinesi operatörlüğü alanında çalışmak üzere iş ...",
@@ -1789,18 +1801,6 @@
       "salary": null,
       "phone": null,
       "foundAt": "2026-12-24T14:39:41.337Z"
-    },
-    {
-      "id": "80e5ce9c4c0a84fb",
-      "title": "iş ilanı: kamyon, personel servis şoförü ve forklift operatörü",
-      "url": "https://www.facebook.com/groups/1259230032279273/posts/1688503156018623",
-      "snippet": "İŞ İLANI: KAMYON, PERSONEL SERVİS ŞOFÖRÜ VE FORKLİFT OPERATÖRÜ İş Tanımı: Şirketimizin sevkiyat, depo ve personel ulaşım süreçlerinde aktif görev alacak, ...",
-      "source": "facebook.com",
-      "category": "kamyon",
-      "district": "Ankara Genel",
-      "salary": null,
-      "phone": null,
-      "foundAt": "2026-12-24T09:40:51.618Z"
     }
   ]
 }
